@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent.parent
 ARTICLES_FILE = ROOT / "data" / "articles.json"
 SAMPLE_FILE = ROOT / "eval" / "temporal_sample.csv"
+GOLD_FILE = ROOT / "eval" / "temporal_gold.json"
 OLD_COMMIT = "2a44161"
 SAMPLE_SIZE = 500
 TEMPORAL_SIZE = 50
@@ -90,6 +91,30 @@ def temporal_accuracy():
     return marks.count("1"), len(done)
 
 
+def same(a, b):
+    a = a.lower().removeprefix("the ")
+    b = b.lower().removeprefix("the ")
+    return a in b or b in a
+
+
+def temporal_gold(articles):
+    gold = json.loads(GOLD_FILE.read_text())
+    total = found = correct = extracted = 0
+    for i, expressions in gold.items():
+        left = list(articles[i]["temporal_expressions"])
+        extracted += len(left)
+        for g in expressions:
+            total += 1
+            hits = [t for t in left if same(g["text"], t["text"])]
+            if hits:
+                t = min(hits, key=lambda t: abs(len(t["text"]) - len(g["text"])))
+                left.remove(t)
+                found += 1
+                if g["value"] <= t["value"] and t["end"] <= g["end"]:
+                    correct += 1
+    return total, found, correct, extracted
+
+
 if __name__ == "__main__":
     new = load(ARTICLES_FILE.read_text())
     old = load(subprocess.run(["git", "show", OLD_COMMIT + ":data/articles.json"],
@@ -107,6 +132,13 @@ if __name__ == "__main__":
         for name, articles, cache in (("Before fix", old, old_cache), ("After fix", new, new_cache)):
             p, r, f = score(articles, ids, cache if use_dateline else None)
             print(f"  {name:11} P={p:.3f}  R={r:.3f}  F1={f:.3f}")
+
+    print()
+    total, found, correct, extracted = temporal_gold(new)
+    print("Temporal expressions in 50 hand-annotated articles:", total)
+    print(f"  Found      : {found}/{total} = {found / total:.2f}")
+    print(f"  Precision  : {found}/{extracted} = {found / extracted:.2f}")
+    print(f"  Normalised : {correct}/{found} = {correct / found:.2f} of found, {correct / total:.2f} of all")
 
     print()
     if not SAMPLE_FILE.exists():
