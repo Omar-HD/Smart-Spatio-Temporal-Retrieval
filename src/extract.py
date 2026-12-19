@@ -9,12 +9,15 @@ import spacy
 from geopy.extra.rate_limiter import RateLimiter
 from geopy.geocoders import Nominatim
 
-from parser import read_articles
+try:
+    from .parser import read_articles
+except ImportError:
+    from parser import read_articles
 
 LIMIT = None
 
 ROOT = Path(__file__).parent.parent
-CACHE_FILE = ROOT / "data" / "geocode_cache.json"
+CACHE_FILE = ROOT / "data" / "places_cache.json"
 OUTPUT_FILE = ROOT / "data" / "articles.json"
 
 MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
@@ -23,26 +26,74 @@ YEAR_PARTS = {"early": 2, "mid": 6, "late": 11}
 WEEK_RE = re.compile(r"week end(?:ed|ing) (.+)", re.I)
 
 nlp = spacy.load("en_core_web_lg")
-geocode = RateLimiter(Nominatim(user_agent="ir-project-reuters", timeout=10).geocode, min_delay_seconds=1)
+geocode = RateLimiter(Nominatim(user_agent="ir-project-reuters", timeout=10).geocode,
+                      min_delay_seconds=1, swallow_exceptions=False)
+
+ALIASES = {
+    "uk": "United Kingdom",
+    "britain": "United Kingdom",
+    "great britain": "United Kingdom",
+    "us": "United States",
+    "usa": "United States",
+    "america": "United States",
+    "united states of america": "United States",
+    "ussr": "Russia",
+    "soviet union": "Russia",
+    "west germany": "Germany",
+    "east germany": "Germany",
+    "uae": "United Arab Emirates",
+    "holland": "Netherlands",
+    "gulf": "Persian Gulf",
+    "arabian gulf": "Persian Gulf",
+    "l.a.": "Los Angeles",
+    "la.": "Louisiana",
+    "nz": "New Zealand",
+}
+FIXED = {
+    "Persian Gulf": {"lat": 26.0, "lon": 52.0, "country": None},
+    "Middle East": {"lat": 29.0, "lon": 41.0, "country": None},
+}
+ALLOWED = {"place", "boundary", "natural", "water", "waterway"}
 
 cache = {}
 if CACHE_FILE.exists():
     cache = json.loads(CACHE_FILE.read_text())
 
 
+def normalize(name):
+    name = " ".join(name.split())
+    if name.lower().startswith("the "):
+        name = name[4:]
+    if name.endswith("'s"):
+        name = name[:-2]
+    name = name.strip(" ,-/")
+    key = name.lower()
+    name = ALIASES.get(key) or ALIASES.get(key.replace(".", "")) or name
+    if name.isupper():
+        name = name.title()
+    return name
+
+
 def find_place(name):
-    if name not in cache:
-        loc = geocode(name, language="en", addressdetails=True)
-        if loc:
-            cache[name] = {
-                "lat": loc.latitude,
-                "lon": loc.longitude,
-                "country": loc.raw["address"].get("country"),
-            }
-        else:
-            cache[name] = None
+    query = normalize(name)
+    if query in FIXED:
+        return FIXED[query]
+    if query not in cache:
+        try:
+            results = geocode(query, exactly_one=False, limit=5, language="en", addressdetails=True)
+        except Exception:
+            return None
+        cache[query] = None
+        for loc in results or []:
+            if loc.raw.get("class") in ALLOWED:
+                cache[query] = {
+                    "lat": loc.latitude,
+                    "lon": loc.longitude,
+                    "country": loc.raw["address"].get("country"),
+                }
+                break
         CACHE_FILE.write_text(json.dumps(cache))
-    return cache[name]
+    return cache[query]
 
 
 def to_date(text, base):
@@ -80,6 +131,9 @@ def get_dates(doc, base):
                 start = end = start.replace(day=PARTS[part])
         else:
             start = end = to_date(text, base)
+            if start and (is_year or "year" in text.lower()):
+                start = start.replace(month=1, day=1)
+                end = start.replace(month=12, day=31)
 
         if start:
             dates.append({
@@ -99,7 +153,7 @@ def get_places(doc):
         if words[-1].rstrip(".").title() in MONTHS:
             words = words[:-1]
         name = " ".join(words)
-        if not name:
+        if not name or any(c.isdigit() for c in name):
             continue
         p = find_place(name)
         if p:
@@ -151,3 +205,7 @@ if __name__ == "__main__":
     print(Counter(a["geopoint_source"] for a in articles))
     print()
     print(json.dumps(articles[0]["temporal_expressions"], indent=2))
+    print()
+    for name in ["U.K.", "Britain", "U.S.", "the United States", "Gulf", "the Persian Gulf",
+                 "Soviet Union", "West Germany", "the United Arab Emirates", "Japan", "Tokyo", "Salvador"]:
+        print(name, "->", find_place(name))
