@@ -57,3 +57,9 @@ urllib3==2.8.0
 wasabi==1.1.3
 weasel==1.0.1
 wrapt==2.5.2
+
+# REST API dependencies
+fastapi==0.168.3
+opentelemetry-api==1.46.2
+starlette==1.11.1
+uvicorn==0.58.0
