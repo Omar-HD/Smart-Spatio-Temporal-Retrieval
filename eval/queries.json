@@ -1,0 +1,24 @@
+{
+  "test": {
+    "Q1":  {"text": "cocoa harvest",               "time": "February 1987",            "place": "Brazil"},
+    "Q2":  {"text": "oil prices OPEC",             "time": "last week of March 1987",  "place": "Persian Gulf"},
+    "Q3":  {"text": "interest rates",              "time": "",                         "place": "Tokyo"},
+    "Q4":  {"text": "grain exports",               "time": "April 1987",               "place": ""},
+    "Q5":  {"text": "",                            "time": "15 June 1987",             "place": "London"},
+    "Q6":  {"text": "coffee export quotas",        "time": "March 1987",               "place": "Brazil"},
+    "Q7":  {"text": "wheat sales",                 "time": "April 1987",               "place": "Soviet Union"},
+    "Q8":  {"text": "yen dollar exchange rate",    "time": "April 1987",               "place": "Tokyo"},
+    "Q9":  {"text": "trade surplus",               "time": "April 1987",               "place": "Japan"},
+    "Q10": {"text": "stock market crash",          "time": "19 October 1987",          "place": "New York"},
+    "Q11": {"text": "tanker attacks shipping",     "time": "June 1987",                "place": "Persian Gulf"},
+    "Q12": {"text": "copper production",           "time": "March 1987",               "place": "Chile"},
+    "Q13": {"text": "palm oil prices",             "time": "March 1987",               "place": "Malaysia"},
+    "Q14": {"text": "bank earnings",               "time": "",                         "place": "New York"},
+    "Q15": {"text": "sugar exports",               "time": "April 1987",               "place": ""}
+  },
+  "train": {
+    "T1": {"text": "natural gas prices",           "time": "March 1987",               "place": "Canada"},
+    "T2": {"text": "tin council debts",            "time": "March 1987",               "place": "London"},
+    "T3": {"text": "grain shipments",              "time": "June 1987",                "place": "Rotterdam"}
+  }
+}

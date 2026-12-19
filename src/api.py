@@ -10,6 +10,7 @@ from fastapi.staticfiles import StaticFiles
 from .autocomplete import get_suggestions
 from .create_index import INDEX, es
 from .georeferences import get_top_georeferences
+from .search_api import router as search_router
 from .timeline import get_documents_over_time
 
 
@@ -17,6 +18,10 @@ app = FastAPI(
     title="Smart Spatio-Temporal Retrieval",
     description="Search and analytics services for the Reuters collection."
 )
+
+
+# Task 5b (Member 3): ranked spatio-temporal retrieval, GET /api/search.
+app.include_router(search_router)
 
 
 # Serve the frontend from the same origin as the REST API.
