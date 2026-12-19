@@ -22,19 +22,31 @@
       "analyzer": {
         "content_analyzer": {
           "type": "custom",
-          "char_filter": ["html_strip"],
+          "char_filter": [
+            "html_strip"
+          ],
           "tokenizer": "standard",
-          "filter": ["lowercase", "english_stop", "min_length_3", "porter_stem"]
+          "filter": [
+            "lowercase",
+            "english_stop",
+            "min_length_3",
+            "porter_stem"
+          ]
         },
         "autocomplete_index": {
           "type": "custom",
           "tokenizer": "standard",
-          "filter": ["lowercase", "autocomplete_filter"]
+          "filter": [
+            "lowercase",
+            "autocomplete_filter"
+          ]
         },
         "autocomplete_search": {
           "type": "custom",
           "tokenizer": "standard",
-          "filter": ["lowercase"]
+          "filter": [
+            "lowercase"
+          ]
         }
       }
     }
@@ -42,12 +54,17 @@
   "mappings": {
     "dynamic": "strict",
     "properties": {
-      "id": { "type": "keyword" },
+      "id": {
+        "type": "keyword"
+      },
       "title": {
         "type": "text",
         "analyzer": "english",
         "fields": {
-          "keyword": { "type": "keyword", "ignore_above": 256 },
+          "keyword": {
+            "type": "keyword",
+            "ignore_above": 256
+          },
           "autocomplete": {
             "type": "text",
             "analyzer": "autocomplete_index",
@@ -62,9 +79,15 @@
       "authors": {
         "type": "nested",
         "properties": {
-          "first_name": { "type": "keyword" },
-          "last_name": { "type": "keyword" },
-          "email": { "type": "keyword" }
+          "first_name": {
+            "type": "keyword"
+          },
+          "last_name": {
+            "type": "keyword"
+          },
+          "email": {
+            "type": "keyword"
+          }
         }
       },
       "date": {
@@ -74,19 +97,38 @@
       "dateline": {
         "type": "text",
         "fields": {
-          "keyword": { "type": "keyword", "ignore_above": 256 }
+          "keyword": {
+            "type": "keyword",
+            "ignore_above": 256
+          }
         }
       },
-      "places": { "type": "keyword" },
-      "topics": { "type": "keyword" },
-      "type": { "type": "keyword" },
-      "geopoint": { "type": "geo_point" },
-      "geopoint_source": { "type": "keyword" },
+      "places": {
+        "type": "keyword"
+      },
+      "topics": {
+        "type": "keyword"
+      },
+      "type": {
+        "type": "keyword"
+      },
+      "geopoint": {
+        "type": "geo_point"
+      },
+      "geopoint_source": {
+        "type": "keyword"
+      },
       "temporal_expressions": {
         "type": "nested",
         "properties": {
-          "text": { "type": "text" },
+          "text": {
+            "type": "text"
+          },
           "value": {
+            "type": "date",
+            "format": "yyyy-MM-dd||yyyy-MM||yyyy"
+          },
+          "end": {
             "type": "date",
             "format": "yyyy-MM-dd||yyyy-MM||yyyy"
           }
@@ -98,11 +140,18 @@
           "text": {
             "type": "text",
             "fields": {
-              "keyword": { "type": "keyword", "ignore_above": 256 }
+              "keyword": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
             }
           },
-          "country": { "type": "keyword" },
-          "location": { "type": "geo_point" }
+          "country": {
+            "type": "keyword"
+          },
+          "location": {
+            "type": "geo_point"
+          }
         }
       },
       "content_vector": {
