@@ -27,8 +27,8 @@ except ImportError:
 # FIXED for the evaluation (handout, Task 5b).
 WEIGHTS = {
     "alpha": 1.0,    # BM25 (unbounded, usually 5..40)
-    "beta": 10.0,    # semantic: knn score is in [0, 1]
-    "gamma": 5.0,    # time decay is in [0, 1]
+    "beta": 20.0,    # semantic: knn score is in [0, 1]
+    "gamma": 2.0,    # time decay is in [0, 1]
     "delta": 5.0,    # geo decay is in [0, 1]
 }
 TIME_SCALE = "7d"      # sigma_t: 7 days away from the query period -> score 0.5
