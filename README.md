@@ -55,6 +55,7 @@ python src/parser.py          # optional: prints parsing statistics
 python src/extract.py         # only if data/articles.json is missing (about 15 min with the cache)
 python src/create_index.py    # creates the index and prints analyzer tests
 python src/indexer.py         # loads all articles into the index
+python src/embed.py           # fills content_vector (run after every indexer.py)
 ```
 
 Expected result of `indexer.py`:
@@ -64,6 +65,13 @@ Indexed      : 21578
 Errors       : 0
 Docs in index: 21578
 ```
+
+## Ranked retrieval and evaluation (Task 5b, Task 6)
+
+`GET /api/search?text=&time=&place=&variant=D` ranks articles with BM25, semantic
+similarity, recency and localization; variants A–D switch signals on and off.
+See [docs/member3.md](docs/member3.md) for the ranking function, the API contract
+and the evaluation steps (`eval/pool.py`, `eval/tune.py`, `eval/evaluate.py`).
 
 ## Notes
 
