@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reuters Explorer | Smart Spatio-Temporal Retrieval</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="/static/styles.css">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#search"><span class="brand-mark" aria-hidden="true">R</span><span>Reuters Explorer<small>Spatio-temporal retrieval</small></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#search">Search</a>
+        <a href="#geography">Geography</a>
+        <a href="#timeline">Timeline</a>
+      </nav>
+      <span id="health" class="status" role="status">Connecting…</span>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="search">
+      <div>
+        <p class="eyebrow">Reuters-21578 collection</p>
+        <h1>Explore the news archive.</h1>
+        <p class="muted">Find articles by title, discover the places mentioned, and explore how news coverage changes over time.</p>
+      </div>
+      <div class="hero-stat"><span>Indexed articles</span><strong id="document-count">—</strong><small id="collection-status">Connecting to Elasticsearch</small></div>
+    </section>
+    <section class="panel search-panel" aria-labelledby="title-heading">
+      <div class="section-heading"><div><h2 id="title-heading">Find an article</h2><p>Title autocomplete with spelling-error tolerance.</p></div><span class="tag">Title search</span></div>
+      <label for="title-query">Article title</label>
+      <input type="search" id="title-query" placeholder="Try cocoa, oil prices, or cocao" autocomplete="off" maxlength="200" aria-controls="suggestions">
+      <p class="hint" id="suggestion-status" role="status">Type at least 3 characters to see suggestions.</p>
+      <ul id="suggestions" class="suggestions"></ul>
+      <div class="integration-note"><strong>Ranked spatio-temporal search</strong><span>Integration pending the ranked retrieval service. Title search is available now.</span></div>
+    </section>
+
+    <section id="geography" class="section" aria-labelledby="geo-heading">
+      <div class="section-heading"><div><p class="eyebrow">Spatial analytics</p><h2 id="geo-heading">Where the news happens</h2><p>Top 10 extracted place names, ranked by the number of mentions.</p></div><button class="secondary" type="button" id="reload-geo">Refresh</button></div>
+      <p class="notice" id="geo-status" role="status">Loading geographical statistics…</p>
+      <div class="geo-grid">
+        <div class="panel map-panel">
+          <h3>Georeference map</h3>
+          <p class="muted small">Circle size represents mention frequency. Select a marker to see its count and stored location.</p>
+          <div id="map" aria-label="Interactive map of top georeferences"></div>
+          <p id="map-status" class="hint" role="status">Coordinates are extracted automatically and may contain geocoding errors.</p>
+        </div>
+        <div class="panel">
+          <h3>Most mentioned places</h3>
+          <p class="muted small">A document is counted once per place, even if the place is mentioned repeatedly.</p>
+          <div class="table-wrap"><table><thead><tr><th>Place / country</th><th class="num">Mentions</th><th class="num">Docs</th></tr></thead><tbody id="geo-rows"></tbody></table></div>
+        </div>
+      </div>
+      <div class="panel comparison">
+        <div><h3>Original Reuters place labels</h3><p class="muted small">These are the dataset's original labels, not extracted mentions. The counts are not directly equivalent.</p></div>
+        <div class="table-wrap"><table><thead><tr><th>Reuters label</th><th class="num">Documents</th></tr></thead><tbody id="reuters-rows"></tbody></table></div>
+      </div>
+    </section>
+
+    <section id="timeline" class="section" aria-labelledby="timeline-heading">
+      <div class="section-heading"><div><p class="eyebrow">Temporal analytics</p><h2 id="timeline-heading">Documents over time</h2><p>Daily publication counts across the archive, including days with zero matching documents.</p></div></div>
+      <div class="panel">
+        <form id="timeline-form">
+          <div class="form-grid">
+            <div class="wide"><label for="text">Text query</label><input id="text" name="text" type="search" maxlength="500" placeholder="e.g. crude oil"></div>
+            <div><label for="start_date">From date</label><input id="start_date" name="start_date" type="date"></div>
+            <div><label for="end_date">To date</label><input id="end_date" name="end_date" type="date"></div>
+            <div><label for="lat">Latitude</label><input id="lat" name="lat" type="number" min="-90" max="90" step="any" placeholder="Optional"></div>
+            <div><label for="lon">Longitude</label><input id="lon" name="lon" type="number" min="-180" max="180" step="any" placeholder="Optional"></div>
+            <div><label for="radius_km">Radius (km)</label><input id="radius_km" name="radius_km" type="number" min="0.01" max="20000" step="any" value="500" required></div>
+          </div>
+          <p class="hint">Leave both coordinates empty for all locations, or select a location from the map. Distances use each article's indexed geopoint.</p>
+          <div class="actions"><button type="submit">Apply filters</button><button type="reset" class="secondary">Reset</button></div>
+        </form>
+        <div class="chart-divider"></div>
+        <div class="stats"><div><span>Matching documents</span><strong id="timeline-total">—</strong></div><div><span>Days with documents</span><strong id="active-days">—</strong></div><div><span>Peak day</span><strong id="peak-day">—</strong><small id="peak-count"></small></div></div>
+        <p id="timeline-status" class="hint" role="status">Loading daily counts…</p>
+        <div class="chart"><canvas id="timeline-chart" role="img" aria-label="Daily publication histogram"></canvas></div>
+        <p id="chart-detail" class="hint" aria-live="polite">Hover over a bar to see its date and count.</p>
+        <details><summary>View daily counts as a table</summary><div class="table-wrap daily-table"><table><thead><tr><th>Date (UTC)</th><th class="num">Documents</th></tr></thead><tbody id="timeline-rows"></tbody></table></div></details>
+      </div>
+    </section>
+  </main>
+  <footer><span>Reuters Explorer · Information Retrieval project</span><a href="/docs">API documentation</a></footer>
+  <dialog id="article-dialog">
+    <div class="dialog-header"><strong>Article details</strong><button id="close-article" type="button" class="secondary">Close</button></div>
+    <h2 id="article-title"></h2><p class="muted" id="article-meta"></p>
+    <div id="article-content" class="article-content"></div>
+    <p id="article-tags" class="hint"></p>
+  </dialog>
+</body>
+</html>
