@@ -1,9 +1,11 @@
 from datetime import date
+from pathlib import Path
 
 from elastic_transport import TransportError
 from elasticsearch import ApiError, NotFoundError
 from fastapi import FastAPI, HTTPException, Query
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
 
 from .autocomplete import get_suggestions
 from .create_index import INDEX, es
@@ -15,6 +17,16 @@ app = FastAPI(
     title="Smart Spatio-Temporal Retrieval",
     description="Search and analytics services for the Reuters collection."
 )
+
+
+# Serve the frontend from the same origin as the REST API.
+FRONTEND = Path(__file__).resolve().parents[1] / "frontend"
+app.mount("/static", StaticFiles(directory=FRONTEND), name="static")
+
+
+@app.get("/", include_in_schema=False)
+def home():
+    return FileResponse(FRONTEND / "index.html")
 
 
 # Return clear HTTP errors when Elasticsearch is unavailable.
