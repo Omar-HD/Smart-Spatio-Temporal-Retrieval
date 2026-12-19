@@ -1,0 +1,595 @@
+qid,split,query_text,query_time,query_place,doc_id,title,date,dateline,places,grade
+Q1,test,cocoa harvest,February 1987,Brazil,1,BAHIA COCOA REVIEW,1987-02-26,"SALVADOR, Feb 26",el-salvador usa uruguay,2
+Q1,test,cocoa harvest,February 1987,Brazil,275,"INDONESIAN TEA, COCOA EXPORTS SEEN UP, COFFEE DOWN",1987-03-02,"JAKARTA, March 2",indonesia,1
+Q1,test,cocoa harvest,February 1987,Brazil,934,"ZIMBABWE MAIZE HARVEST LOWER AFTER BUMPER CROPS HARARE, March 3",1987-03-03,,zimbabwe,0
+Q1,test,cocoa harvest,February 1987,Brazil,1582,TORRENTIAL RAINS HALT ARGENTINE GRAIN HARVEST,1987-03-04,"BUENOS AIRES, March 4",argentina,0
+Q1,test,cocoa harvest,February 1987,Brazil,1785,PERU SUGAR HARVEST SEEN LOWER -- USDA,1987-03-04,"WASHINGTON, March 4",usa peru,0
+Q1,test,cocoa harvest,February 1987,Brazil,8613,CHINA SAYS POSSIBLE GOOD HARVEST DESPITE DROUGHT,1987-03-24,"PEKING, March 24",china,0
+Q1,test,cocoa harvest,February 1987,Brazil,9903,MADAGASCAR COCOA PRODUCTION ESTIMATED HIGHER,1987-03-26,"ANTANANARIVO, March 26",madagascar,1
+Q1,test,cocoa harvest,February 1987,Brazil,9919,BRAZIL SOY HARVEST 13 PCT COMPLETE - NEWSLETTER,1987-03-26,"****SAO PAULO, March 26",brazil,0
+Q1,test,cocoa harvest,February 1987,Brazil,10584,COCOA BUFFER DIFFERENTIALS DETAILED,1987-03-27,"LONDON, March 27",uk malaysia brazil cameroon ghana ivory-coast togo,1
+Q1,test,cocoa harvest,February 1987,Brazil,10742,EC COMMISSIONER WELCOMES COCOA ACCORD,1987-03-30,"BRUSSELS, March 30",belgium,1
+Q1,test,cocoa harvest,February 1987,Brazil,11811,GHANA COCOA PURCHASES SLOW,1987-04-01,"LONDON, April 1",ghana,1
+Q1,test,cocoa harvest,February 1987,Brazil,12763,LONDON COCOA TRADES AT LOWS BY MIDMORNING,1987-04-03,"LONDON, April 3",uk,1
+Q1,test,cocoa harvest,February 1987,Brazil,13601,LONDON COCOA 1300 - APR 7,1987-04-07,,,0
+Q1,test,cocoa harvest,February 1987,Brazil,13773,NY COCOA OPG 7-APR,1987-04-07,,,0
+Q1,test,cocoa harvest,February 1987,Brazil,13817,NY COCOA 1000,1987-04-07,,,0
+Q1,test,cocoa harvest,February 1987,Brazil,13920,NY COCOA 10:30,1987-04-07,,,0
+Q1,test,cocoa harvest,February 1987,Brazil,13934,LONDON COCOA MIDAFTERNOON - APR 7,1987-04-07,,,0
+Q1,test,cocoa harvest,February 1987,Brazil,13999,NY COCOA 11:00,1987-04-07,,,0
+Q1,test,cocoa harvest,February 1987,Brazil,14129,NY COCOA 11:31,1987-04-07,,,0
+Q1,test,cocoa harvest,February 1987,Brazil,14228,LONDON COCOA CLOSING - APR 7,1987-04-07,,,0
+Q1,test,cocoa harvest,February 1987,Brazil,14233,NY COCOA 12:00,1987-04-07,,,0
+Q1,test,cocoa harvest,February 1987,Brazil,14338,NY COCOA 12:30,1987-04-07,,,0
+Q1,test,cocoa harvest,February 1987,Brazil,14343,LONDON COCOA CLOSES NARROWLY MIXED,1987-04-07,"LONDON, April 7",,1
+Q1,test,cocoa harvest,February 1987,Brazil,14440,CUBA CRUDE SUGAR HARVEST FAR BEHIND SCHEDULE,1987-04-07,"HAVANA, April 7",cuba,0
+Q1,test,cocoa harvest,February 1987,Brazil,14511,NY COCOA FUTURES CLOSE MIXED,1987-04-07,"NEW YORK, April 6",,1
+Q1,test,cocoa harvest,February 1987,Brazil,14651,BAHIA COCOA FUTURES CLSG,1987-04-07,"SALVADOR, BRAZIL, APR 7",,0
+Q1,test,cocoa harvest,February 1987,Brazil,15095,COCOA EXPORTERS EXPECTED TO LIMIT SALES,1987-04-08,"YAOUNDE, April 8",cameroon brazil ivory-coast ghana,1
+Q1,test,cocoa harvest,February 1987,Brazil,15106,BRAZIL GRAIN HARVEST FACES STORAGE PROBLEMS,1987-04-08,"SAO PAULO, April 8",brazil,0
+Q1,test,cocoa harvest,February 1987,Brazil,18375,CUBA SUGAR HARVEST ENDS AFTER LONG DELAYS,1987-06-15,"HAVANA, June 15",cuba,0
+Q1,test,cocoa harvest,February 1987,Brazil,18531,FIJI MAKES SUGAR PAYMENT TO GET HARVEST STARTED,1987-06-18,"SUVA, June 18",fiji,0
+Q1,test,cocoa harvest,February 1987,Brazil,21530,CHINA FORECASTS 397 MLN TONNES GRAIN HARVEST,1987-10-19,"PEKING, Oct 19",china,0
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,144,OPEC MAY HAVE TO MEET TO FIRM PRICES - ANALYSTS,1987-02-26,"NEW YORK, Feb 26",usa,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,597,OPEC PRESIDENT SAYS OIL MARKET BEING MANIPULATED,1987-03-02,"KINGSTON, March 2",,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,1306,OIL PRICES RISE ON SAUDI EFFORT,1987-03-03,"NEW YORK, MARCH 3",usa saudi-arabia japan,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,1909,OPEC STICKING FIRM ON OFFICIAL PRICES - SUBROTO,1987-03-05,"TOKYO, March 5",japan indonesia qatar,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,3303,CANADIAN OIL COMPANIES RAISE CRUDE PRICES,1987-03-09,"NEW YORK, March 9",usa canada,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,3571,"OPEC REAFFIRMS COMMITMENT TO FIXED PRICES, CEILING",1987-03-11,"LAGOS, March 11",nigeria,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,4658,Opec deliberately under 15.8 mln barrel ceiling to defend price - Subroto,1987-03-13,,,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,4664,"OPEC DEFENDING 18 DLR PRICE, SUBROTO SAYS",1987-03-13,"JAKARTA, March 13",indonesia,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,4714,"OPEC DEFENDING 18 DLR PRICE, SUBROTO SAYS",1987-03-13,"JAKARTA, March 13",indonesia,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,5167,SAUDI OIL MINISTER SEES NO NEED TO ALTER OPEC PACT,1987-03-15,"RIYADH, March 15",saudi-arabia,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,6177,OPEC WANTS 18 DLR OIL PRICE - OAPEC OFFICIAL,1987-03-17,"BRUSSELS, March 17",belgium,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,6208,OPEC WANTS 18 DLR OIL PRICE - OAPEC OFFICIAL,1987-03-17,"BRUSSELS, March 17",belgium,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,9031,CALTEX TO RAISE BAHRAIN OIL PRODUCT PRICES,1987-03-24,"NEW YORK, March 24",usa,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,10228,OIL EXECUTIVES SEE GRADUAL RISE IN PRICES,1987-03-26,"HOUSTON, March 26",usa,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,10693,INDONESIA LIMITS OIL PRICE IMPACT-FINANCE MINISTER,1987-03-30,"JAKARTA, March 30",indonesia,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,11171,WOODSIDE SAYS LOSS REFLECTS LOWER OIL PRICES,1987-03-31,"MELBOURNE, March 31",australia,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,11723,OIL PRICES SAID NOW BASED ON FUTURES PRICE,1987-03-31,"SAN ANTONIO, TEXAS, March 31",usa,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,13281,OIL PRICES SEEN HOLDING STEADY IN SECOND QUARTER,1987-04-06,"TOKYO, April 6",japan,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,14614,GULF EDIBLE OIL PRICES - April 7,1987-04-07,Fob Gulf edible oils,,0
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,15946,AMOCO <AN> OPTIMISTIC WITH STABLE OIL PRICES,1987-04-09,"CHICAGO, April 9",usa,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,17359,DECLINE IN U.S. DOLLAR MAY BOOST OPEC OIL PRICE,1987-04-28,"HOUSTON, April 28",usa,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,17478,PEMEX OFFICIAL SAYS OPEC OUTPUT CRITICAL TO PRICE,1987-06-01,"TOKYO, June 1",japan,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,19285,U.S. OIL PRICES STRONG AHEAD OF OPEC MEETING,1987-06-19,"NEW YORK, June 19",usa iran algeria libya saudi-arabia iran iraq kuwait,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,19497,OIL MARKETS SHOW RESPECT FOR NEW OPEC ACCORD,1987-06-29,"SINGAPORE, June 29",singapore japan,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,19560,IRAQ REJECTS NEW OPEC OIL QUOTA,1987-06-29,"BAGHDAD, June 29",iraq iran,1
+Q2,test,oil prices OPEC,last week of March 1987,Persian Gulf,19588,INTERNATIONAL SPOT OIL PRICES FIRM ON OPEC ACCORD,1987-06-29,"LONDON, June 29",,1
+Q3,test,interest rates,,Tokyo,322,JAPAN TO PROMOTE INTEREST RATE LIBERALISATION,1987-03-02,"TOKYO, March 2",japan,2
+Q3,test,interest rates,,Tokyo,1427,GM'S <GM> PONTIAC HAS INTEREST RATE INCENTIVES,1987-03-04,"PONTIAC, Mich., March 4",usa,1
+Q3,test,interest rates,,Tokyo,1995,SPAIN DEREGULATES BANK DEPOSIT INTEREST RATES,1987-03-05,"MADRID, March 5",spain,1
+Q3,test,interest rates,,Tokyo,2384,FED'S JOHNSON SEES INTEREST RATES STABLE,1987-03-05,"WASHINGTON, March 5",,1
+Q3,test,interest rates,,Tokyo,2952,HONG KONG BANKS LEAVE INTEREST RATES UNCHANGED,1987-03-06,"HONG KONG, March 7",hong-kong,1
+Q3,test,interest rates,,Tokyo,3493,INDONESIAN BANKS RAISE INTEREST RATES,1987-03-11,"JAKARTA, March 11",indonesia,1
+Q3,test,interest rates,,Tokyo,6350,LAWSON EXPECTS INTEREST RATE FALL SOON,1987-03-18,"LONDON, March 18",uk,1
+Q3,test,interest rates,,Tokyo,6352,THAI BANKS WEIGH NEW INTEREST RATE CUT,1987-03-18,"BANGKOK, March 18",thailand,1
+Q3,test,interest rates,,Tokyo,7310,GERMAN BANKS SEE LOW INTEREST RATES CONTINUING,1987-03-19,"BONN, March 19",west-germany,1
+Q3,test,interest rates,,Tokyo,7538,SHORT-TERM YEN INTEREST RATES SEEN FALLING SOON,1987-03-19,"TOKYO, March 20",,2
+Q3,test,interest rates,,Tokyo,11776,SEIPP SAYS GERMAN INTEREST RATES SHOULD FALL,1987-04-01,"FRANKFURT, April 1",west-germany,1
+Q3,test,interest rates,,Tokyo,11858,LOWER INTEREST RATES SEEN FOLLOWING IRISH BUDGET,1987-04-01,"DUBLIN, April 1",ireland,1
+Q3,test,interest rates,,Tokyo,12073,IIF EXECUTIVE SEES INTEREST RATES DECLINING,1987-04-01,"WASHINGTON, April 1",usa,1
+Q3,test,interest rates,,Tokyo,12084,AUSTRIAN BANKS DIVIDED OVER INTEREST RATE CUT,1987-04-01,"VIENNA, April 1",austria,1
+Q3,test,interest rates,,Tokyo,12122,NEW VENEZUELA DEBT INTEREST RATE GOES INTO EFFECT,1987-04-01,"CARACAS, April 1",venezuela,1
+Q3,test,interest rates,,Tokyo,12278,CCC INTEREST RATE FOR APRIL IS SIX PCT -- USDA,1987-04-01,"WASHINGTON, April 1",usa,1
+Q3,test,interest rates,,Tokyo,13024,WHITE HOUSE SAYS INTEREST RATES REFLECT MARKET,1987-04-03,"WASHINGTON, April 3",usa,1
+Q3,test,interest rates,,Tokyo,14642,DESJARDINS GROUP LOWERS VISA INTEREST RATE,1987-04-07,"MONTREAL, April 7",canada,1
+Q3,test,interest rates,,Tokyo,15310,WOJNILOWER SEES DROP IN U.S. INTEREST RATES,1987-04-08,"NEW YORK, April 8",usa,1
+Q3,test,interest rates,,Tokyo,15552,SPANISH EMPLOYERS WORRIED BY HIGH INTEREST RATES,1987-04-09,"MADRID, April 9",spain,1
+Q3,test,interest rates,,Tokyo,16083,"INTEREST RATE DIFFERENTIALS TOO SMALL, BANKER SAYS",1987-04-09,"WASHINGTON, April 9",usa switzerland,1
+Q3,test,interest rates,,Tokyo,16214,U.S. SENATE LEADER CALLS FOR INTEREST RATE CUTS,1987-04-13,"WASHINGTON, April 12",usa,1
+Q3,test,interest rates,,Tokyo,17063,BANK OF SPAIN RAISES INTEREST RATES,1987-04-24,"MADRID, April 24",spain,1
+Q3,test,interest rates,,Tokyo,17191,HONG KONG BANKS LEAVE INTEREST RATES UNCHANGED,1987-04-24,"HONG KONG, April 25",hong-kong,1
+Q3,test,interest rates,,Tokyo,17247,UAE TO RECOGNISE CONTRACTUAL INTEREST RATES,1987-04-27,"ABU DHABI, April 27",uae,1
+Q3,test,interest rates,,Tokyo,17881,Tokyo - Bundesbank's Schlesinger sees no reason to lower interest rates,1987-06-02,,,1
+Q3,test,interest rates,,Tokyo,20033,Bundesbank has no interest in higher capital market rates - Poehl,1987-10-20,,,1
+Q3,test,interest rates,,Tokyo,20759,REAGAN SAYS THERE IS ROOM FOR FURTHER DECLINES IN INTEREST RATES,1987-10-20,,,1
+Q3,test,interest rates,,Tokyo,20769,REAGAN SEES ROOM FOR INTEREST RATE DECLINES,1987-10-20,"WASHINGTON, Oct 20",usa,1
+Q4,test,grain exports,April 1987,,106,GRAIN SHIPS LOADING AT PORTLAND,1987-02-26,"PORTLAND, Feb 26",usa,1
+Q4,test,grain exports,April 1987,,2223,WORLD GRAIN TRADE RECOVERY MAY BE UNDERWAY,1987-03-05,"MINNEAPOLIS, March 5",usa,1
+Q4,test,grain exports,April 1987,,2456,USDA COMMENTS ON EXPORT SALES,1987-03-05,"WASHINGTON, March 5",usa ussr japan iraq china belgium south-korea mexico italy west-germany spain italy australia south-korea thailand venezuela taiwan indonesia,1
+Q4,test,grain exports,April 1987,,3256,LONDON GRAIN FREIGHTS,1987-03-09,"LONDON, March 9 - FIXTURE",uk,1
+Q4,test,grain exports,April 1987,,3386,GRAIN SHIPS LOADING AT PORTLAND,1987-03-09,"PORTLAND, March 9",usa,1
+Q4,test,grain exports,April 1987,,4637,CHINA'S JANUARY GRAIN EXPORTS FALL,1987-03-13,"PEKING, March 13",china,1
+Q4,test,grain exports,April 1987,,7215,TRADERS DETAIL EC GRAIN EXPORT LICENCES,1987-03-19,"LONDON, March 19",uk,1
+Q4,test,grain exports,April 1987,,11065,REPORT ON EXPORT MARKETS FOR U.S. GRAIN DELAYED,1987-03-30,"WASHINGTON, March 30",usa,2
+Q4,test,grain exports,April 1987,,11316,SOVIET UNION FEATURES IN U.K. GRAIN EXPORTS,1987-03-31,"LONDON, March 31",ussr uk,1
+Q4,test,grain exports,April 1987,,11911,ARGENTINE GRAIN SHIPPING SITUATION,1987-04-01,"BUENOS AIRES, April 1",argentina,2
+Q4,test,grain exports,April 1987,,12161,LONDON GRAIN FREIGHT ENQUIRIES,1987-04-01,"LONDON, April 1",uk,1
+Q4,test,grain exports,April 1987,,12327,GRAIN SHIPS LOADING AT PORTLAND,1987-04-01,"PORTLAND, April 1",usa,2
+Q4,test,grain exports,April 1987,,12361,ARGENTINE GRAIN/OILSEED EXPORT PRICES ADJUSTED,1987-04-01,"BUENOS AIRES, April 1",argentina,2
+Q4,test,grain exports,April 1987,,12428,U.K. GRAIN EXPORTS CONTINUE TO RISE SHARPLY,1987-04-02,"LONDON, April 2",uk,2
+Q4,test,grain exports,April 1987,,13162,ARGENTINE GRAIN SHIPMENTS IN THE WEEK TO APRIL 1,1987-04-03,"BUENOS AIRES, April 3",argentina,2
+Q4,test,grain exports,April 1987,,13173,ARGENTINE GRAIN/OILSEED EXPORT PRICES ADJUSTED,1987-04-03,"BUENOS AIRES, April 3",argentina,2
+Q4,test,grain exports,April 1987,,13179,EXPORT BUSINESS - GRAINS/OILSEEDS COMPLEX,1987-04-03,"CHICAGO, April 3",usa,2
+Q4,test,grain exports,April 1987,,13201,IBC CLOSES EXPORT REGISTRATIONS - EXPORTERS,1987-04-03,"RIO DE JANEIRO, April 3",brazil,0
+Q4,test,grain exports,April 1987,,13861,ARGENTINE GRAIN/OILSEED EXPORT PRICES ADJUSTED,1987-04-07,"BUENOS AIRES, April 7",,2
+Q4,test,grain exports,April 1987,,14437,CHICAGO BOARD OF TRADE DELIVERABLE GRAIN STOCKS,1987-04-07,April 7,,1
+Q4,test,grain exports,April 1987,,14520,CHICAGO CASH GRAIN,1987-04-07,"CHICAGO, APRIL 7",,1
+Q4,test,grain exports,April 1987,,14580,RICHMOND CASH GRAIN,1987-04-07,,,1
+Q4,test,grain exports,April 1987,,14602,PORTLAND DAILY GRAIN - APRIL 7 (USDA),1987-04-07,,,1
+Q4,test,grain exports,April 1987,,14607,DAILY PORTLAND GRAIN EXPORT PRICES - APRIL 7,1987-04-07,,,2
+Q4,test,grain exports,April 1987,,14716,EXPORT BUSINESS - GRAINS/OILSEEDS COMPLEX,1987-04-07,"CHICAGO, April 7",,2
+Q4,test,grain exports,April 1987,,15500,RPT - ARGENTINE GRAIN/OILSEED EXPORT PRICES ADJUSTED,1987-04-09,"BUENOS AIRES, April 8",argentina,2
+Q4,test,grain exports,April 1987,,15726,LONDON GRAIN FREIGHTS,1987-04-09,"LONDON, April 9 - FIXTURES - TBN",uk,1
+Q4,test,grain exports,April 1987,,15728,LONDON GRAIN FREIGHT ENQUIRIES,1987-04-09,"LONDON, April 9",uk,1
+Q4,test,grain exports,April 1987,,15890,SEASONAL EXPORTS REPORTED BY U.S. EXPORTERS,1987-04-09,"WASHINGTON, April 9",usa,2
+Q4,test,grain exports,April 1987,,15914,COARSE GRAIN SUPPLY/DEMAND BY COUNTRY -- USDA,1987-04-09,"WASHINGTON, April 9",usa ussr japan argentina canada thailand,1
+Q4,test,grain exports,April 1987,,16071,ARGENTINE GRAIN MARKET REVIEW,1987-04-09,"BUENOS AIRES, April 9",argentina,1
+Q5,test,,15 June 1987,London,1,BAHIA COCOA REVIEW,1987-02-26,"SALVADOR, Feb 26",el-salvador usa uruguay,0
+Q5,test,,15 June 1987,London,2,STANDARD OIL <SRD> TO FORM FINANCIAL UNIT,1987-02-26,"CLEVELAND, Feb 26",usa,0
+Q5,test,,15 June 1987,London,3,TEXAS COMMERCE BANCSHARES <TCB> FILES PLAN,1987-02-26,"HOUSTON, Feb 26",usa,0
+Q5,test,,15 June 1987,London,4,TALKING POINT/BANKAMERICA <BAC> EQUITY OFFER,1987-02-26,"LOS ANGELES, Feb 26",usa brazil,0
+Q5,test,,15 June 1987,London,5,NATIONAL AVERAGE PRICES FOR FARMER-OWNED RESERVE,1987-02-26,"WASHINGTON, Feb 26",usa,0
+Q5,test,,15 June 1987,London,6,ARGENTINE 1986/87 GRAIN/OILSEED REGISTRATIONS,1987-02-26,"BUENOS AIRES, Feb 26",argentina,0
+Q5,test,,15 June 1987,London,7,RED LION INNS FILES PLANS OFFERING,1987-02-26,"PORTLAND, Ore., Feb 26",usa,0
+Q5,test,,15 June 1987,London,8,USX <X> DEBT DOWGRADED BY MOODY'S,1987-02-26,"NEW YORK, Feb 26",usa,0
+Q5,test,,15 June 1987,London,9,CHAMPION PRODUCTS <CH> APPROVES STOCK SPLIT,1987-02-26,"ROCHESTER, N.Y., Feb 26",usa,0
+Q5,test,,15 June 1987,London,10,COMPUTER TERMINAL SYSTEMS <CPML> COMPLETES SALE,1987-02-26,"COMMACK, N.Y., Feb 26",usa,0
+Q5,test,,15 June 1987,London,11,COBANCO INC <CBCO> YEAR NET,1987-02-26,"SANTA CRUZ, Calif., Feb 26",usa,0
+Q5,test,,15 June 1987,London,12,OHIO MATTRESS <OMT> MAY HAVE LOWER 1ST QTR NET,1987-02-26,"CLEVELAND, Feb 26",usa,0
+Q5,test,,15 June 1987,London,13,AM INTERNATIONAL INC <AM> 2ND QTR JAN 31,1987-02-26,"CHICAGO, Feb 26",usa,0
+Q5,test,,15 June 1987,London,14,BROWN-FORMAN INC <BFD> 4TH QTR NET,1987-02-26,"LOUISVILLE, Ky., Feb 26",usa,0
+Q5,test,,15 June 1987,London,15,NATIONAL INTERGROUP<NII> TO OFFER PERMIAN UNITS,1987-02-26,"PITTSBURGH, Feb 26",usa,0
+Q5,test,,15 June 1987,London,16,ECONOMIC SPOTLIGHT - BANKAMERICA <BAC>,1987-02-26,"LOS ANGELES, Feb 26",usa brazil,0
+Q5,test,,15 June 1987,London,17,NATIONAL HEALTH ENHANCEMENT <NHES> NEW PROGRAM,1987-02-26,"PHOENIX, Ariz., Feb 26",usa,0
+Q5,test,,15 June 1987,London,18,DEAN FOODS <DF> SEES STRONG 4TH QTR EARNINGS,1987-02-26,"CHICAGO, Feb 26",usa,0
+Q5,test,,15 June 1987,London,19,BONUS WHEAT FLOUR FOR NORTH YEMEN -- USDA,1987-02-26,"WASHINGTON, Feb 26",yemen-arab-republic usa,0
+Q5,test,,15 June 1987,London,20,CREDIT CARD DISCLOSURE BILLS INTRODUCED,1987-02-26,"WASHINGTON, Feb 26",usa,0
+Q5,test,,15 June 1987,London,18386,REICHHOLD <RCI> UNIT HIKES PRICES ON PRODUCTS,1987-06-15,"DOVER, Del., June 15",usa,1
+Q5,test,,15 June 1987,London,18395,CAOBISCO CONDEMNS EC OILS AND FATS TAX PROPOSAL,1987-06-15,"LONDON, June 15",uk,2
+Q5,test,,15 June 1987,London,18396,ISO DEFERS DEBATE ON BUDGET CONTRIBUTIONS,1987-06-15,"LONDON, June 15",uk,2
+Q5,test,,15 June 1987,London,18435,DOWTY TO BUY BOEING UNIT FOR 42.5 MLN DLRS,1987-06-16,"LONDON, June 16",uk,1
+Q5,test,,15 June 1987,London,18438,VALIN POLLIN BUYS U.S. CARTER ORGANISATION,1987-06-16,"LONDON, June 16",uk,1
+Q5,test,,15 June 1987,London,18446,PASCO CORP ISSUES 85 MLN DLR EQUITY WARRANT BOND,1987-06-16,"LONDON, June 16",uk,1
+Q5,test,,15 June 1987,London,18474,AEGON NV ISSUES 100 MLN DLR EUROBOND,1987-06-18,"LONDON, June 18",uk,1
+Q5,test,,15 June 1987,London,18483,BERISFORD LIFTS FIRST HALF PROFIT 2.5 MLN STG,1987-06-18,"LONDON, June 18",uk,1
+Q5,test,,15 June 1987,London,18495,BRITISH TELECOM RAISES 1986/87 PROFIT 11.7 PCT,1987-06-18,"LONDON, June 18",uk,1
+Q5,test,,15 June 1987,London,18497,JOHNSON MATTHEY RAISE PRETAX PROFITS BY 67.8 PCT,1987-06-18,"LONDON, June 18",uk,1
+Q5,test,,15 June 1987,London,18499,BERISFORD SIX PCT PROFIT RISE MAINTAINS MOMENTUM,1987-06-18,"LONDON, June 18",uk,1
+Q5,test,,15 June 1987,London,18505,ALCAN AUSTRALIA SEEKS 100 MLN DLR FACILITY,1987-06-18,"LONDON, June 18",australia,1
+Q5,test,,15 June 1987,London,18508,"GLAXO HAS NO KNOWLEDGE OF BEARISH PRESS ARTICLE LONDON, June 18",1987-06-18,,uk usa,1
+Q5,test,,15 June 1987,London,18511,BET SAYS RESULTS SHOW STRATEGY IS WORKING,1987-06-18,"LONDON, June 18",uk,1
+Q5,test,,15 June 1987,London,18514,LONDON INTERNATIONAL RAISE PROFITS BY 3.05 MLN,1987-06-18,"LONDON, June 18",uk,1
+Q5,test,,15 June 1987,London,18522,TEHRAN WITHDRAWS MORE DIPLOMATS FROM BRITAIN,1987-06-18,"LONDON, June 18",uk iran,1
+Q5,test,,15 June 1987,London,18539,U.K. UNEMPLOYMENT FALLS BELOW THREE MLN IN MAY,1987-06-18,"LONDON, June 18",uk,1
+Q5,test,,15 June 1987,London,18540,U.K. EARNINGS UP UNDERLYING 7.75 PCT IN APRIL,1987-06-18,"LONDON, June 18",uk,1
+Q5,test,,15 June 1987,London,18541,U.K. CLEARING BANK LENDING RISES SHARPLY IN MAY,1987-06-18,"LONDON, May 18",uk,1
+Q5,test,,15 June 1987,London,18553,BRITAIN PULLS OUT MORE DIPLOMATS FROM IRAN,1987-06-18,"LONDON, June 18",uk iran,1
+Q6,test,coffee export quotas,March 1987,Brazil,232,PRODUCER SPLIT HEATS UP COFFEE QUOTA TALKS,1987-03-01,"LONDON, March 1",uk colombia,2
+Q6,test,coffee export quotas,March 1987,Brazil,249,"COFFEE QUOTA TALKS CONTINUE, NO ACCORD SEEN LIKELY",1987-03-01,"LONDON, March 2",uk brazil,2
+Q6,test,coffee export quotas,March 1987,Brazil,290,ICO TALKS ON COFFEE QUOTAS TO RESUME AT NOON,1987-03-02,"LONDON, March 2",uk,1
+Q6,test,coffee export quotas,March 1987,Brazil,402,COFFEE QUOTA TALKS CONTINUE BUT NO AGREEMENT YET,1987-03-02,"LONDON, March 2",uk,1
+Q6,test,coffee export quotas,March 1987,Brazil,908,"ZAIRE ACCEPTS TIN-EXPORT QUOTA, ATPC SAYS",1987-03-03,"KUALA LUMPUR, March 3",malaysia zaire,0
+Q6,test,coffee export quotas,March 1987,Brazil,1312,COFFEE MAY FALL MORE BEFORE NEW QUOTA TALKS,1987-03-03,"LONDON, March 3",uk brazil,2
+Q6,test,coffee export quotas,March 1987,Brazil,1842,RIO COFFEE TRADE PREFERS NO PACT TO QUOTA CUT,1987-03-04,"RIO DE JANEIRO, March 4",brazil,2
+Q6,test,coffee export quotas,March 1987,Brazil,1910,THAI COFFEE EXPORTS RISE IN 1986,1987-03-05,"BANGKOK, March 5",thailand,1
+Q6,test,coffee export quotas,March 1987,Brazil,1936,JAPANESE MINISTRY DENIES EXPORT QUOTA FOR DAIHATSU,1987-03-05,"TOKYO, March 5",japan usa,0
+Q6,test,coffee export quotas,March 1987,Brazil,3955,BRAZIL COFFEE EXPORTS DISRUPTED BY STRIKE,1987-03-11,"RIO DE JANEIRO, MARCH 11",brazil,1
+Q6,test,coffee export quotas,March 1987,Brazil,4039,ECUADOR TO ASK OPEC TO RAISE EXPORT QUOTA,1987-03-11,"CARACAS, March 11",venezuela ecuador,0
+Q6,test,coffee export quotas,March 1987,Brazil,4129,ECUADOR TO ASK OPEC TO RAISE EXPORT QUOTA,1987-03-12,"CARACAS, March 12",ecuador,0
+Q6,test,coffee export quotas,March 1987,Brazil,5134,NO HEAVY COFFEE EXPORT IMPLIED-COLOMBIA OFFICIAL,1987-03-13,"BOGOTA, March 13",colombia,1
+Q6,test,coffee export quotas,March 1987,Brazil,5471,COLOMBIA COFFEE EXPORTERS BELIEVE IN PRAGMATISM,1987-03-16,"BOGOTA, March 16",colombia,1
+Q6,test,coffee export quotas,March 1987,Brazil,10959,IBC EXPECTED TO MAINTAIN COFFEE EXPORT FORMULA,1987-03-30,"RIO DE JANEIRO, March 30",brazil,2
+Q6,test,coffee export quotas,March 1987,Brazil,11183,INDIA REDUCES EXPORT DUTY ON COFFEE,1987-03-31,"NEW DELHI, March 31",india,1
+Q6,test,coffee export quotas,March 1987,Brazil,11265,ICO BOARD PASSES OVER COFFEE QUOTA ISSUE,1987-03-31,"LONDON, March 31",uk brazil,2
+Q6,test,coffee export quotas,March 1987,Brazil,12008,RESTORATION OF COFFEE EXPORT QUOTAS BEFORE OCTOBER SEEMS UNLIKELY - ICO PRODUCER DELEGATES,1987-04-01,,,1
+Q6,test,coffee export quotas,March 1987,Brazil,12399,THAI TRADERS OPPOSE REIMPOSITION OF COFFEE QUOTAS,1987-04-02,"BANGKOK, April 2",thailand,1
+Q6,test,coffee export quotas,March 1987,Brazil,19318,EUROPEAN COFFEE TRADE PROPOSES NEW QUOTA FORMULA,1987-06-19,"AMSTERDAM, June 19",netherlands brazil colombia kenya indonesia nicaragua costa-rica el-salvador,1
+Q6,test,coffee export quotas,March 1987,Brazil,19387,COLOMBIA HELPFUL BUT COFFEE QUOTAS UNCERTAIN--U.S.,1987-06-19,"WASHINGTON, June 19",usa colombia brazil,1
+Q6,test,coffee export quotas,March 1987,Brazil,19586,COLOMBIA OPTIMISTIC ON COFFEE QUOTAS,1987-06-29,,,1
+Q6,test,coffee export quotas,March 1987,Brazil,20382,IBC SEEKS EXPORT DETAILS TO SET COFFEE QUOTAS,1987-10-20,"RIO DE JANEIRO, Oct 20",brazil,1
+Q7,test,wheat sales,April 1987,Soviet Union,253,CANADA-EGYPT WHEAT NEGOTIATIONS TO CONTINUE,1987-03-01,"CAIRO, March 2",egypt canada,1
+Q7,test,wheat sales,April 1987,Soviet Union,874,OFFICIAL INQUIRY SET FOR AUSTRALIAN WHEAT INDUSTRY,1987-03-02,"CANBERRA, March 3",australia,1
+Q7,test,wheat sales,April 1987,Soviet Union,1094,YUGOSLAVIA WHEAT FREE OF WINTERKILL - USDA,1987-03-03,"WASHINGTON, March 3",usa yugoslavia,1
+Q7,test,wheat sales,April 1987,Soviet Union,1257,FRENCH EXPORTERS SEE HIGHER WHEAT SALES TO CHINA,1987-03-03,"PARIS, March 3",france china,1
+Q7,test,wheat sales,April 1987,Soviet Union,1396,BANGLADESH PASSES ON TENDER FOR SOFT WHEAT,1987-03-03,"CHICAGO, March 3",usa bangladesh,1
+Q7,test,wheat sales,April 1987,Soviet Union,1570,FROST NOT EXPECTED TO DAMAGE POLAND'S WHEAT,1987-03-04,"WARSAW, March 4",poland,1
+Q7,test,wheat sales,April 1987,Soviet Union,1640,FRENCH WHEAT EXPORTS TO EC FALL,1987-03-04,"PARIS, March 4",france uk west-germany belgium greece netherlands spain,1
+Q7,test,wheat sales,April 1987,Soviet Union,1907,AUSTRALIAN WHEAT EXPORTS RISE IN FEBRUARY,1987-03-05,"MELBOURNE, March 5",australia china egypt iraq japan south-korea ussr,1
+Q7,test,wheat sales,April 1987,Soviet Union,2382,"CHINA ADDS, CANCELS WHEAT COMMITMENTS - USDA",1987-03-05,"WASHINGTON, March 5",usa china,1
+Q7,test,wheat sales,April 1987,Soviet Union,3335,USDA ESTIMATES AUSTRALIA WHEAT CROP,1987-03-09,"WASHINGTON, March 9",usa australia,1
+Q7,test,wheat sales,April 1987,Soviet Union,4057,AWB SAYS AUSTRALIAN WHEAT SALES OVER 10 MLN TONNES,1987-03-12,"MELBOURNE, March 12",australia,1
+Q7,test,wheat sales,April 1987,Soviet Union,6339,BANGLADESH PURCHASE OF WHEAT CONFIRMED,1987-03-18,"DHAKA, March 18",bangladesh,1
+Q7,test,wheat sales,April 1987,Soviet Union,7471,SHULTZ NOT OPPOSED TO WHEAT SUBSIDY TO SOVIETS,1987-03-19,"WASHINGTON, March 19",usa ussr,1
+Q7,test,wheat sales,April 1987,Soviet Union,8604,"U.K., AUSTRALIA OFFER WHEAT TO BANGLADESH",1987-03-24,"DHAKA, March 24",uk australia bangladesh,1
+Q7,test,wheat sales,April 1987,Soviet Union,11208,U.K. WHEAT AND BARLEY EXPORTS ADJUSTED UPWARDS,1987-03-31,"LONDON, March 31",uk,1
+Q7,test,wheat sales,April 1987,Soviet Union,11834,U.K. INTERVENTION FEED WHEAT SOLD TO HOME MARKET,1987-04-01,"LONDON, April 1",uk,1
+Q7,test,wheat sales,April 1987,Soviet Union,12420,AWB CALLS FOR TIGHTER WHEAT QUALITY CONTROLS,1987-04-02,"MELBOURNE, April 2",australia,1
+Q7,test,wheat sales,April 1987,Soviet Union,12458,FRANCE SOLD WHEAT FLOUR TO CHINA - ONIC,1987-04-02,"PARIS, April 2",france china,1
+Q7,test,wheat sales,April 1987,Soviet Union,12638,EC FREES MORE U.K. INTERVENTION WHEAT FOR SALE,1987-04-02,"LONDON, April 2",uk,1
+Q7,test,wheat sales,April 1987,Soviet Union,12723,JORDAN TENDERING FOR U.S. WHEAT - EXPORTERS,1987-04-02,"KANSAS CITY, April 2",usa jordan,1
+Q7,test,wheat sales,April 1987,Soviet Union,12726,BRAZIL BUYS FRENCH WHEAT AT TENDER,1987-04-02,"RIO DE JANEIRO, April 2",brazil france,1
+Q7,test,wheat sales,April 1987,Soviet Union,12762,U.K. WHEAT MARKET EASES ON INTERVENTION RELEASE,1987-04-03,"LONDON, April 3",uk,1
+Q7,test,wheat sales,April 1987,Soviet Union,12802,LONDON GRAINS SEES WHEAT RECOVER FROM LOWS,1987-04-03,"LONDON, April 3",uk,1
+Q7,test,wheat sales,April 1987,Soviet Union,12887,PAKISTAN NOT SEEN AS MAJOR WHEAT EXPORTER,1987-04-03,"ISLAMABAD, April 3",pakistan,1
+Q7,test,wheat sales,April 1987,Soviet Union,13636,LONDON GRAINS SEE FURTHER NEARBY WHEAT GAINS,1987-04-07,"LONDON, April 7",,1
+Q7,test,wheat sales,April 1987,Soviet Union,13729,U.K. INTERVENTION WHEAT SOLD TO HOME MARKET,1987-04-07,"LONDON, April 7",uk,1
+Q7,test,wheat sales,April 1987,Soviet Union,14157,KANSAS CITY WHEAT MARGINALLY FIRMER AT MIDDAY,1987-04-07,"KANSAS CITY, April 7",,1
+Q7,test,wheat sales,April 1987,Soviet Union,14268,MINNEAPOLIS SPRING WHEAT MOSTLY UP AT MIDDAY,1987-04-07,"MINNEAPOLIS, April 7",,1
+Q7,test,wheat sales,April 1987,Soviet Union,14301,CBT WHEAT FUTURES EASE TO MIXED BY MIDSESSION,1987-04-07,"CHICAGO, April 7",,1
+Q7,test,wheat sales,April 1987,Soviet Union,14432,MINNEAPOLIS WHEAT PROTEIN SCALES,1987-04-07,"MINNEAPOLIS, April 7",,1
+Q7,test,wheat sales,April 1987,Soviet Union,14444,CHICAGO DELIVERABLE WHEAT STOCKS,1987-04-07,"CHICAGO, April 7",,1
+Q7,test,wheat sales,April 1987,Soviet Union,14450,MINNEAPOLIS SPRING WHEAT CLOSES HIGHER,1987-04-07,"MINNEAPOLIS, April 7",,1
+Q7,test,wheat sales,April 1987,Soviet Union,14457,TOLEDO DELIVERABLE WHEAT STOCKS,1987-04-07,"TOLEDO, April 7",,1
+Q7,test,wheat sales,April 1987,Soviet Union,14477,MINNEAPOLIS DELIVERABLE SPRING WHEAT STOCKS,1987-04-07,"MINNEAPOLIS, April 7",,1
+Q7,test,wheat sales,April 1987,Soviet Union,14484,CANADIAN WHEAT BOARD FOR APRIL 7,1987-04-07,,,1
+Q7,test,wheat sales,April 1987,Soviet Union,14487,CBT WHEAT FUTURES RALLY TO CLOSE HIGHER,1987-04-07,"CHICAGO, April 7",,1
+Q7,test,wheat sales,April 1987,Soviet Union,15132,TUNISIA EXPECTED TO TENDER FOR FRENCH WHEAT,1987-04-08,"PARIS, April 8",france tunisia,1
+Q7,test,wheat sales,April 1987,Soviet Union,15582,"YUGOSLAVIA TO TENDER FOR 100,000 TONNES WHEAT",1987-04-09,"WASHINGTON, April 9",usa yugoslavia,1
+Q7,test,wheat sales,April 1987,Soviet Union,15836,EGYPT CANCELS WHEAT TENDER,1987-04-09,"PARIS, April 9",france egypt,1
+Q7,test,wheat sales,April 1987,Soviet Union,15864,WHEAT BY CLASS BREAKDOWN,1987-04-09,"WASHINGTON, April 9",usa,1
+Q7,test,wheat sales,April 1987,Soviet Union,15868,USDA ESTIMATES AUSTRALIA WHEAT CROP,1987-04-09,"WASHINGTON, April 9",usa australia,1
+Q7,test,wheat sales,April 1987,Soviet Union,15869,USDA ESTIMATES CHINA WHEAT,1987-04-09,"WASHINGTON, April 9",usa china,1
+Q7,test,wheat sales,April 1987,Soviet Union,15916,EXPORT BONUS WHEAT FOR JORDAN --USDA,1987-04-09,"WASHINGTON, April 9",usa jordan,1
+Q7,test,wheat sales,April 1987,Soviet Union,16974,SMALL QUANTITY OF U.K. WHEAT SOLD TO HOME MARKET,1987-04-21,"LONDON, April 21",uk,1
+Q7,test,wheat sales,April 1987,Soviet Union,18297,U.S. WHEAT IN SENEGAL MARKET -- USDA,1987-06-02,"WASHINGTON, June 2",usa senegal,1
+Q7,test,wheat sales,April 1987,Soviet Union,20611,CCC PREPARING WHEAT CATALOGUE,1987-10-20,"KANSAS CITY, OCT 20",usa,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,221,AVERAGE YEN CD RATES FALL IN LATEST WEEK,1987-02-26,"TOKYO, Feb 27",japan,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,872,JAPANESE ECONOMIST SEES STABLE YEN/DOLLAR RATES,1987-03-02,"KUALA LUMPUR, March 3",japan usa,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,2327,FED'S JOHNSON SAYS DOLLAR IS VERY CLOSE TO APPROPRIATE EXCHANGE RATE LEVEL,1987-03-05,,,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,4616,MIYAZAWA SAYS EXCHANGE RATES WILL STAY STABLE,1987-03-12,"TOKYO, March 13",japan,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,4675,Miyazawa says current dollar/yen rate not necessarily satisfactory,1987-03-13,,,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,4712,MIYAZAWA SAYS EXCHANGE RATES WILL STAY STABLE,1987-03-13,"TOKYO, March 13",japan,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,8584,Dollar hits record low of 149.78 yen - Tokyo dealers,1987-03-23,,,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,8984,BALDRIGE SAYS CHANGES NEEDED IN EXCHANGE RATES OF CURRENCIES PEGGED TO DOLLAR,1987-03-24,,,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,9149,"YEN MAY RISE TO 140 TO THE DOLLAR, NIKKEIREN SAYS",1987-03-25,"TOKYO, March 25",japan,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,9224,CENTRAL BANKS BUY DOLLARS FOR YEN IN LONDON,1987-03-25,"LONDON, March 25",uk japan,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,9282,Bundesbank buys dollars for yen - Frankfurt dealers,1987-03-25,,,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,9862,"BANK OF FRANCE BUYS DOLLARS, SELLS YEN - DEALERS",1987-03-26,,,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,9871,"BANK OF FRANCE BUYS DOLLARS, SELLS YEN - DEALERS",1987-03-26,"PARIS, March 26",france,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,9946,DOLLAR/YEN INTERVENTION RESPONDS TO PRESSURE,1987-03-26,"PARIS, March 26",france,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,10263,Bank of Japan buys dollars around 149.00 yen - Tokyo dealers,1987-03-26,,,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,10323,Bank of France buying dollars for yen - banking sources,1987-03-27,,,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,10337,Bundesbank bought dollars against yen in Frankfurt - dealers,1987-03-27,,,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,10359,"BUNDESBANK BOUGHT DOLLARS AGAINST YEN, DEALERS SAY",1987-03-27,"FRANKFURT, March 27",west-germany,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,10370,swiss national bank says bought dollars against yen,1987-03-27,,,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,10650,DOLLAR OPENS AT A RECORD LOW FOR TOKYO AT 145.80 YEN - DEALERS,1987-03-29,,,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,10651,"Bank of Japan intervenes, buys dollars around 145.90-95 yen -- Tokyo dealers",1987-03-29,,,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,10652,DOLLAR FALLS BELOW 145.00 YEN IN TOKYO -- DEALERS,1987-03-29,,,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,10683,"TOKYO STOCKS PLUNGE 502.98 TO 21,675.04 DUE TO YEN RISE AGAINST DOLLAR -- BROKERS",1987-03-30,,japan,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,11164,BANK OF JAPAN BUYS DOLLARS AROUND 145.75 YEN - DEALERS,1987-03-30,,japan,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,13324,HUNGARIAN EXCHANGE RATES,1987-04-07,"BUDAPEST, April 7, Reuter",,0
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,14320,bBANK OF CANADA DOLLAR STERLING RATES,1987-04-07,"Ottawa, Apr 7",,0
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,14777,Bank of Japan buys dollars shortly after opening at around 145.30 yen -- dealers,1987-04-07,,japan,2
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,15689,FED SEEN BUYING DOLLARS FOR YEN IN OPEN MARKET,1987-04-09,"NEW YORK, April 9",usa,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,16066,BANK OF JAPAN INTERVENES TO BUY DOLLARS AROUND 143.70 YEN - DEALERS,1987-04-09,,japan,2
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,16067,DOLLAR OPENS AT RECORD TOKYO LOW 143.75 YEN (PREVIOUS RECORD 144.70) - DEALERS,1987-04-09,,japan,2
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,16068,DOLLAR OPENS AT TOKYO RECORD LOW OF 143.75 YEN,1987-04-09,"TOKYO, April 10",japan,2
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,16069,DOLLAR FALLS BELOW 143 YEN IN TOKYO,1987-04-09,"TOKYO, April 10",japan,2
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,16074,AVERAGE YEN CD RATES FALL IN LATEST WEEK,1987-04-09,"TOKYO, April 10",japan,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,16106,BANK OF JAPAN ACTIVELY BUYING DOLLARS AT AROUND 142.20 YEN IN TOKYO - DEALERS,1987-04-13,,japan,2
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,16754,"Bank of Japan intervening to support dollar against yen, dealers",1987-04-17,,japan,2
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,16976,SWISS NATIONAL BANK SELLS YEN AGAINST DOLLAR,1987-04-21,"ZURICH, April 21",switzerland,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,16977,BUNDESBANK INTERVENES TO BUY DOLLARS AGAINST YEN,1987-04-21,"FRANKFURT, April 21",west-germany,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,17044,Dollar trades at post-war low of 139.50 yen in Tokyo - brokers,1987-04-23,,usa japan,2
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,17064,BUNDESBANK BOUGHT DOLLARS FOR YEN IN OPEN MARKET,1987-04-24,"FRANKFURT, April 24",west-germany,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,17196,UAE TO COORDINATE EXCHANGE RATES WITH GCC,1987-04-26,"ABU DHABI, April 26",uae,0
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,18422,JAPAN MINISTRY SAYS DOLLAR SHOULD BE ABOVE 170 YEN,1987-06-15,"TOKYO, June 16",japan,1
+Q8,test,yen dollar exchange rate,April 1987,Tokyo,21573,TOKYO DEALERS SEE DOLLAR POISED TO BREACH 140 YEN,1987-10-19,"TOKYO, Oct 19",japan west-germany usa,1
+Q9,test,trade surplus,April 1987,Japan,271,JAPAN FEBRUARY INTERIM TRADE SURPLUS JUMPS,1987-03-02,"TOKYO, March 2",japan,1
+Q9,test,trade surplus,April 1987,Japan,890,SOUTH KOREAN TRADE SURPLUS NARROWS IN FEBRUARY,1987-03-03,"SEOUL, March 3",south-korea,1
+Q9,test,trade surplus,April 1987,Japan,1656,S. KOREAN TRADE SURPLUS WITH U.S. SEEN FALLING,1987-03-04,"CHICAGO, March 4,",usa japan south-korea,1
+Q9,test,trade surplus,April 1987,Japan,1932,BELGOLUX TRADE MOVES INTO SURPLUS IN 1986,1987-03-05,"BRUSSELS, March 5",belgium luxembourg,1
+Q9,test,trade surplus,April 1987,Japan,2648,BAKER SEES LOWER JAPANESE TRADE SURPLUS,1987-03-06,"WASHINGTON, March 6",usa japan,1
+Q9,test,trade surplus,April 1987,Japan,4115,CANADA JANUARY TRADE SURPLUS 533 MLN DLRS,1987-03-12,"OTTAWA, Mar 12",canada,1
+Q9,test,trade surplus,April 1987,Japan,5146,SWEDISH TRADE SURPLUS RISES IN FEBRUARY,1987-03-14,"STOCKHOLM, March 14",sweden,1
+Q9,test,trade surplus,April 1987,Japan,5684,BRAZIL TRADE SURPLUS RISES IN FEBRUARY,1987-03-16,"RIO DE JANEIRO, March 16",brazil,1
+Q9,test,trade surplus,April 1987,Japan,5692,BRAZIL'S TRADE SURPLUS DOUBLED IN FEBRUARY,1987-03-16,"RIO DE JANEIRO, March 16",brazil,1
+Q9,test,trade surplus,April 1987,Japan,6952,JAPAN MARCH INTERIM TRADE SURPLUS FALLS,1987-03-19,"TOKYO, March 19",japan,1
+Q9,test,trade surplus,April 1987,Japan,7628,JAPAN UNDER ATTACK OVER TRADE SURPLUS,1987-03-20,"TOKYO, March 20",japan usa,2
+Q9,test,trade surplus,April 1987,Japan,9712,TRADE SURPLUS CUT WOULD BENEFIT JAPAN - SUMITA,1987-03-26,"TOKYO, March 26",japan,1
+Q9,test,trade surplus,April 1987,Japan,9748,German February trade surplus 10.4 billion marks (Jan surplus 7.2 billion) - official,1987-03-26,,,1
+Q9,test,trade surplus,April 1987,Japan,9777,TRADE SURPLUS CUT WOULD BENEFIT JAPAN - SUMITA,1987-03-26,"TOKYO, March 26",japan,1
+Q9,test,trade surplus,April 1987,Japan,10295,Japan February trade surplus 8.14 billion dlrs (January 5.70 billion surplus),1987-03-27,,,1
+Q9,test,trade surplus,April 1987,Japan,10297,"JAPAN FEBRUARY CURRENT ACCOUNT, TRADE SURPLUS JUMP",1987-03-27,"TOKYO, March 27",japan,1
+Q9,test,trade surplus,April 1987,Japan,10341,TRADE SURPLUS WILL POSE ADDED PRESSURES FOR JAPAN,1987-03-27,"TOKYO, March 27",japan,1
+Q9,test,trade surplus,April 1987,Japan,10372,S. AFRICAN TRADE SURPLUS RISES SHARPLY IN FEBRUARY,1987-03-27,"JOHANNESBURG, March 27",south-africa,1
+Q9,test,trade surplus,April 1987,Japan,10376,"JAPAN FEBRUARY CURRENT ACCOUNT, TRADE SURPLUS JUMP",1987-03-27,"TOKYO, March 27",japan,1
+Q9,test,trade surplus,April 1987,Japan,13482,TAIWAN TRADE SURPLUS WIDENS IN FIRST QUARTER,1987-04-07,"TAIPEI, April 7",taiwan,1
+Q9,test,trade surplus,April 1987,Japan,14862,SOUTH KOREA MOVES TO SLOW GROWTH OF TRADE SURPLUS,1987-04-08,"SEOUL, April 8",south-korea usa,1
+Q9,test,trade surplus,April 1987,Japan,15428,CANADA FEBRUARY TRADE SURPLUS 1.25 BILLION DLRS AFTER JANUARY 623 MLN DLRS SURPLUS,1987-04-09,,canada,1
+Q9,test,trade surplus,April 1987,Japan,15430,CANADA FEBRUARY TRADE SURPLUS 1.2 BILLION DLRS,1987-04-09,"OTTAWA, April 9",canada,1
+Q9,test,trade surplus,April 1987,Japan,16052,CHILEAN TRADE SURPLUS NARROWS SLIGHTLY IN FEBRUARY,1987-04-09,"Santiago, april 9",chile,1
+Q9,test,trade surplus,April 1987,Japan,16777,JAPAN FARM REFORM A KEY TO TRIMMING TRADE SURPLUS,1987-04-17,"TOKYO, April 17",japan usa,2
+Q9,test,trade surplus,April 1987,Japan,17180,BRAZIL TRADE SURPLUS FALLS SHARPLY IN MARCH,1987-04-24,"RIO DE JANEIRO, APRIL 24",brazil,1
+Q9,test,trade surplus,April 1987,Japan,17186,BRAZIL TRADE SURPLUS FALLS SHARPLY IN MARCH,1987-04-24,"RIO DE JANEIRO, APRIL 24",brazil,1
+Q9,test,trade surplus,April 1987,Japan,17243,"GERMAN TRADE SURPLUS SHOULD NARROW, BUNDESBANK SAYS",1987-04-27,"FRANKFURT, April 27",west-germany,1
+Q9,test,trade surplus,April 1987,Japan,17251,SOUTH AFRICAN TRADE SURPLUS FALLS SHARPLY IN MARCH,1987-04-27,"PRETORIA, April 27",south-africa,1
+Q9,test,trade surplus,April 1987,Japan,17374,"TAIWAN RESERVES RISE ON TRADE SURPLUS, SPECULATION",1987-04-29,"TAIPEI, April 29",taiwan,1
+Q9,test,trade surplus,April 1987,Japan,19044,JAPAN'S JUNE INTERIM TRADE SURPLUS NARROWS,1987-06-19,"TOKYO, June 19",japan,1
+Q9,test,trade surplus,April 1987,Japan,19569,German May trade surplus 10.6 billion marks (April surplus 8.9 billion) - official,1987-06-29,,,1
+Q9,test,trade surplus,April 1987,Japan,20757,BRAZIL'S SEPT TRADE SURPLUS HIGHEST OF THE YEAR,1987-10-20,"RIO DE JANEIRO, Oct 20",brazil,1
+Q10,test,stock market crash,19 October 1987,New York,368,PHILADELPHIA PORT CLOSED BY TANKER CRASH,1987-03-02,"PHILADELPHIA, March 2",usa,0
+Q10,test,stock market crash,19 October 1987,New York,1373,JEFFERIES AND CO MAKING MARKET FOR GM STOCK,1987-03-03,"LOS ANGELES, March 3",usa,0
+Q10,test,stock market crash,19 October 1987,New York,7273,TRIPLE-EXPIRATION MAY JOLT STOCK MARKET,1987-03-19,"CHICAGO, March 19",usa,1
+Q10,test,stock market crash,19 October 1987,New York,8385,SEC FINDS SEPTEMBER 11-12 U.S. STOCK MARKET DROP NOT DUE TO INDEX TRADING,1987-03-23,,,1
+Q10,test,stock market crash,19 October 1987,New York,8712,JEFFERIES <JEFG> SETS MARKETS IN THREE STOCKS,1987-03-24,"LOS ANGELES, March 24",usa,0
+Q10,test,stock market crash,19 October 1987,New York,9408,"BAT SHARES UNDERVALUED, SAY STOCK MARKET ANALYSTS",1987-03-25,"LONDON, March 25",uk,0
+Q10,test,stock market crash,19 October 1987,New York,10589,"AMERICAN STOCK EXCHANGE, U.K. FIRM PLAN MARKET",1987-03-27,"LONDON, March 27",uk usa,1
+Q10,test,stock market crash,19 October 1987,New York,10655,"TOKYO STOCK MARKET AVERAGE PLUNGES 372.73 POINTS TO 21,805.29 -- BROKERS",1987-03-29,,,1
+Q10,test,stock market crash,19 October 1987,New York,10828,"BRAZIL BANK STRIKE CONTINUES, STOCK MARKET CLOSED",1987-03-30,,brazil,0
+Q10,test,stock market crash,19 October 1987,New York,11390,U.S. STOCK MARKET OVERREACTS TO TARIFFS - YEUTTER,1987-03-31,"WASHINGTON, March 31",usa japan,1
+Q10,test,stock market crash,19 October 1987,New York,11495,"STOCK MARKET FUNDAMENTALLY SOUND AND STRONG, WHITE HOUSE SPOKESMAN SAYS",1987-03-31,,,1
+Q10,test,stock market crash,19 October 1987,New York,11502,WHITE HOUSE SAYS STOCK MARKET SOUND AND STRONG,1987-03-31,"WASHINGTON, March 31",usa,1
+Q10,test,stock market crash,19 October 1987,New York,13248,INDONESIAN AIRLINER CRASH KILLS 27 PEOPLE,1987-04-05,"JAKARTA, April 5",indonesia,0
+Q10,test,stock market crash,19 October 1987,New York,14282,WEIS MARKETS <WMK> IN THREE FOR TWO STOCK SPLIT,1987-04-07,"SUNBURY, Pa., April 7",usa,0
+Q10,test,stock market crash,19 October 1987,New York,14869,SEOUL STOCK MARKET CONSOLIDATES ON STATE MEASURES,1987-04-08,"SEOUL, April 8",south-korea,1
+Q10,test,stock market crash,19 October 1987,New York,14944,"BRITAIN, JAPAN CLASH OVER STOCK MARKET ACCESS",1987-04-08,"TOKYO, April 8",uk japan,1
+Q10,test,stock market crash,19 October 1987,New York,15073,JAL BOEING CRASH CAUSED BY FAULTY REPAIRS-REPORT,1987-04-08,"TOKYO, April 8",japan,0
+Q10,test,stock market crash,19 October 1987,New York,20028,WILL WORLD RECESSION FOLLOW STOCK MARKET PLUNGE?,1987-10-20,"TOKYO, Oct 20",japan usa,1
+Q10,test,stock market crash,19 October 1987,New York,20065,Stoltenberg says global share price crash overdone and unfounded,1987-10-20,,,1
+Q10,test,stock market crash,19 October 1987,New York,20070,STOLTENBERG SAYS GLOBAL SHARE CRASH OVERDONE,1987-10-20,"BONN, Oct 20",west-germany,1
+Q10,test,stock market crash,19 October 1987,New York,20182,TRADERS SAY US STOCKS IN SHARP REBOUND FOLLOWING BOND MARKET RALLY,1987-10-20,,,2
+Q10,test,stock market crash,19 October 1987,New York,20427,FDIC'S SEIDMAN SAYS STOCK MARKET DROP NOT HAVING ANY IMPACT ON BANKS,1987-10-20,,,2
+Q10,test,stock market crash,19 October 1987,New York,20571,STOCK TUMBLE MAY SCARE RETIREES OUT OR MARKET,1987-10-20,"MIAMI, Oct 20",usa,2
+Q10,test,stock market crash,19 October 1987,New York,20614,U.S. SAFETY NETS SHOULD BLOCK 1929-TYPE CRASH,1987-10-20,"WASHINGTON, Oct 20",usa,2
+Q10,test,stock market crash,19 October 1987,New York,20678,SENATOR URGES ACTION TO STABILIZE STOCK MARKETS,1987-10-20,"WASHINGTON, Oct 20",usa,2
+Q10,test,stock market crash,19 October 1987,New York,20823,COMPUTER SYSTEMS STRAINED BY MARKET COLLAPSE,1987-10-20,"NEW YORK, Oct 20",usa,2
+Q10,test,stock market crash,19 October 1987,New York,20857,Miyazawa says overseas stock plunges not likely to cause Tokyo market freefall,1987-10-19,,,1
+Q10,test,stock market crash,19 October 1987,New York,20860,STOCK MARKET'S FALL MAY BE BAD OMEN FOR REPUBLICANS,1987-10-19,"WASHINGTON, Oct 19",usa,2
+Q10,test,stock market crash,19 October 1987,New York,20867,U.S. STOCK DECLINE RENEWS DEBATE ABOUT FUTURES,1987-10-19,"NEW YORK, Oct 19",usa,2
+Q10,test,stock market crash,19 October 1987,New York,20899,"JAPANESE STOCKS WILL FALL, BUT NOT LIKE WALL ST",1987-10-19,"NEW YORK, Oct 19",japan usa,1
+Q10,test,stock market crash,19 October 1987,New York,20908,U.S. BANKERS WARN OF EXTENDED STOCK MARKET DROP,1987-10-19,"DALLAS, Oct. 19",usa,2
+Q10,test,stock market crash,19 October 1987,New York,20924,NYSE CHAIRMAN SAYS MARKET DECLINE NOT A CRASH,1987-10-19,"NEW YORK, Oct 19",usa,2
+Q10,test,stock market crash,19 October 1987,New York,20934,"NYSE CHAIRMAN PHELAN SAYS STOCK MARKET UNDERWENT SIGNIFICANT CORRECTION TODAY, NOT CRASH",1987-10-19,,,2
+Q10,test,stock market crash,19 October 1987,New York,20963,WALL STREET SUFFERS WORST EVER SELLOFF,1987-10-19,"NEW YORK, Oct 19",,2
+Q10,test,stock market crash,19 October 1987,New York,21107,MARKET FALL DISCUSSED AT REAGAN LUNCH,1987-10-19,"WASHINGTON, Oct 19",usa,2
+Q10,test,stock market crash,19 October 1987,New York,21384,DOW STOCK MARKET DROPS OVER 100 POINTS,1987-10-19,,,2
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,368,PHILADELPHIA PORT CLOSED BY TANKER CRASH,1987-03-02,"PHILADELPHIA, March 2",usa,0
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,5191,JAPAN LINE SELLING TANKERS AND BULKERS,1987-03-15,"TOKYO, March 16",japan,0
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,5852,LOOPHOLE FOR TANKERS IN NORWAY'S S. AFRICA BAN,1987-03-17,"OSLO, March 17",norway south-africa,0
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,5866,IRAN SAID TO ATTACK CYPRIOT TANKER,1987-03-17,"TOKYO, March 17",japan iran cyprus,1
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,6404,IRAQ SAYS IT ATTACKS TWO SHIPS IN GULF,1987-03-18,"BAGHDAD, March 18",iraq iraq,1
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,6436,SHIPS HELD UP AT CALCUTTA,1987-03-18,"BOMBAY, March 18",india,0
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,6714,SHELL CANADA <SHC> TO SELL TANKERS TO SOCANAV,1987-03-18,"MONTREAL, March 18",canada,0
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,7959,REGENCY CRUISES <SHIP> SELLS SHIP INTEREST,1987-03-20,"NEW YORK, March 20",usa,0
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,8197,IRANIAN TANKER ATTACKED OVER WEEKEND - LLOYDS,1987-03-23,"LONDON, March 23",uk iran,1
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,8421,U.S. PREPARED TO ESCORT KUWAITI TANKERS,1987-03-23,"WASHINGTON, March 23",usa iran iraq kuwait,1
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,8675,U.S. OFFERS TO ESCORT KUWAITI TANKERS IN GULF,1987-03-24,"WASHINGTON, March 24",usa kuwait iran,1
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,12371,N.Y. TANKERS - April 1,1987-04-01,,usa,0
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,13320,KUWAIT MAY RE-REGISTER GULF TANKERS - NEWSPAPER,1987-04-07,"NEW YORK, April 7",usa kuwait ussr,1
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,13542,KUWAIT MAY RE-REGISTER GULF TANKERS - NEWSPAPER,1987-04-07,"NEW YORK, April 7",usa kuwait ussr,1
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,14709,N.Y. TANKERS - April 7,1987-04-07,,usa,0
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,16040,N.Y. TANKERS - April 9,1987-04-09,,usa,0
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,16366,SOVIET TANKERS SET TO CARRY KUWAITI OIL,1987-04-13,"KUWAIT, April 13",ussr kuwait usa,1
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,17462,MOSCOW SAYS WILL RETALIATE AGAINST GULF ATTACKS,1987-06-01,"KUWAIT, June 1",kuwait ussr,2
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,18231,U.S. TO PROTECT ONLY AMERICAN SHIPS,1987-06-02,"WASHINGTON, June 2",usa,1
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,18444,MITSUBISHI HEAVY BUILDS ENERGY-SAVING TANKER,1987-06-16,"TOKYO, June 16",japan,0
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,19403,KUWAIT SEEN WANTING TO LEASE SOME U.S. TANKERS,1987-06-19,"WASHINGTON, June 19",usa kuwait saudi-arabia,1
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,19591,CHIRAC ATTACKS EC COMMISSION BUDGET PROPOSALS,1987-06-29,"PARIS, June 29",,0
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,19594,SUPERTANKERS ANCHOR OFF BAHRAIN AFTER ATTACKS,1987-06-29,"BAHRAIN, June 29",,2
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,19684,CHANCES OF DIRECT U.S.-IRAN GULF CLASH SEEN LOW,1987-06-29,"KUWAIT, June 29",kuwait usa iran,1
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,19756,U.S.CONGRESSMAN TO SEE REAGAN ON GULF REFLAGGING,1987-06-29,"WASHINGTON, June 29",usa iran,1
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,19797,ANGLO AMERICAN ATTACKS KEY APARTHEID LAW,1987-06-29,"JOHANNESBURG, June 29",south-africa,0
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,20034,IRANIAN TANKER REPORTS SIGHTING MINE IN GULF,1987-10-20,"BAHRAIN, Oct 20",bahrain iran,1
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,20464,"US WARNS IRAN, BEGINS ESCORTING TANKER CONVOY",1987-10-20,"WASHINGTON, Oct 20",usa iran kuwait,1
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,21006,DIPLOMATS CALL U.S. ATTACK ON OIL RIG RESTRAINED,1987-10-19,"BAHRAIN, Oct 19",bahrain usa iran,1
+Q11,test,tanker attacks shipping,June 1987,Persian Gulf,21475,AIRCRAFT ATTACK IRANIAN OIL RIGS IN SOUTHERN GULF,1987-10-19,"BAHRAIN, Oct 19",bahrain iran usa,1
+Q12,test,copper production,March 1987,Chile,22,MAGMA LOWERS COPPER 0.75 CENT TO 66 CTS,1987-02-26,"NEW YORK, Feb 26",usa,1
+Q12,test,copper production,March 1987,Chile,793,U.S. REFINERY COPPER STOCKS FALL IN JANUARY,1987-03-02,"NEW YORK, March 2",usa,1
+Q12,test,copper production,March 1987,Chile,800,COPPER STOCKS OUTSIDE U.S. INCREASE IN DECEMBER,1987-03-02,"NEW YORK, March 2",usa uk,1
+Q12,test,copper production,March 1987,Chile,816,U.S. BRASS MILL COPPER STOCKS LOWER IN JANUARY,1987-03-02,"NEW YORK, March 2",usa,1
+Q12,test,copper production,March 1987,Chile,1148,COPPER STUDY GROUP CONSIDERED AT GENEVA MEETING,1987-03-03,"GENEVA, March 3",switzerland usa,1
+Q12,test,copper production,March 1987,Chile,1184,TOTAL U.S. COPPER STOCKS LOWER IN JANUARY,1987-03-03,"NEW YORK, March 3",usa,1
+Q12,test,copper production,March 1987,Chile,2764,COPPER MEETING AGREES GOALS OF STUDY GROUP,1987-03-06,"GENEVA, March 6",switzerland,1
+Q12,test,copper production,March 1987,Chile,3613,OUTOKUMPU RESTRUCTURES COPPER DIVISION,1987-03-11,"HELSINKI, March 11",finland,1
+Q12,test,copper production,March 1987,Chile,4291,MAGMA <MGCPV> SEES PROFITABLE COPPER PRODUCTION,1987-03-12,"NEW YORK, March 12",usa,1
+Q12,test,copper production,March 1987,Chile,4431,PERU'S CENTROMIN SAYS NO COPPER FORCE MAJEURE,1987-03-12,"LIMA, March 12",peru,1
+Q12,test,copper production,March 1987,Chile,5435,MIM TO ACQUIRE STAKE IN GERMAN COPPER PRODUCER,1987-03-16,"FRANKFURT, March 16",west-germany,1
+Q12,test,copper production,March 1987,Chile,5788,RENISON GOLDFIELDS EXTENDS LYELL COPPER MINE LIFE,1987-03-17,"SYDNEY, March 17",australia,1
+Q12,test,copper production,March 1987,Chile,5827,ZAMBIA STOPS SENDING COPPER THROUGH SOUTH AFRICA,1987-03-17,"LUSAKA, March 17",zambia south-africa,1
+Q12,test,copper production,March 1987,Chile,5888,TALKING POINT/COPPER STOCKS,1987-03-17,"NEW YORK, March 17",usa,1
+Q12,test,copper production,March 1987,Chile,6025,ZAMBIAN MINISTER CONFIRMS COPPER DIVERSION,1987-03-17,"LUSAKA, March 17",zambia south-africa,1
+Q12,test,copper production,March 1987,Chile,6846,COPPER INDUSTRY ASKS LME FOR STRATEGY STATEMENT,1987-03-18,"LONDON, March 18",uk,1
+Q12,test,copper production,March 1987,Chile,6927,CHILEAN COPPER WORKERS ELECT LEFT-WING LEADERS,1987-03-18,"SANTIAGO, March 18",chile,2
+Q12,test,copper production,March 1987,Chile,7552,PHILIPPINE COPPER SMELTER FACES SHIPMENT DELAYS,1987-03-20,"MANILA, March 20",philippines usa,1
+Q12,test,copper production,March 1987,Chile,12223,INSPIRATION LOWERS COPPER PRICE TO 66.50 CTS/LB,1987-04-01,"NEW YORK, April 1",usa,1
+Q12,test,copper production,March 1987,Chile,12692,SEVENTEEN MISSING COPPER MINERS FOUND ALIVE,1987-04-02,"MURDOCHVILLE, Que., April 2",canada,1
+Q12,test,copper production,March 1987,Chile,12980,"CHILE, CHINA TO ESTABLISH PEKING COPPER PLANT",1987-04-03,"LONDON, April 3",uk china chile,1
+Q12,test,copper production,March 1987,Chile,13681,FRENCH COPPER - APR 7,1987-04-07,,,0
+Q12,test,copper production,March 1987,Chile,13810,LONDON COPPER INDICATION AT 1500 - APR 7,1987-04-07,,,0
+Q12,test,copper production,March 1987,Chile,13927,NY COMEX COPPER 1030,1987-04-07,,,0
+Q12,test,copper production,March 1987,Chile,13997,NY COMEX COPPER 1100,1987-04-07,,,0
+Q12,test,copper production,March 1987,Chile,14127,NY COMEX COPPER 1130,1987-04-07,,,0
+Q12,test,copper production,March 1987,Chile,14237,NY COMEX COPPER 12:00,1987-04-07,,,0
+Q12,test,copper production,March 1987,Chile,14274,SCRAP COPPER QUOTED AT NOMINAL 51.50 CENTS,1987-04-07,"New York, April 7",,1
+Q12,test,copper production,March 1987,Chile,14341,NY COMEX COPPER 12:30,1987-04-07,,,0
+Q12,test,copper production,March 1987,Chile,14805,NIPPON MINING LOWERS COPPER PRICE,1987-04-07,"TOKYO, April 8",japan,1
+Q12,test,copper production,March 1987,Chile,16110,ELECTROLYTIC REFINING LOWERS COPPER PRICE,1987-04-13,"MELBOURNE, April 13",australia,1
+Q12,test,copper production,March 1987,Chile,18849,ZAMBIAN COPPER INDUSTRY HOPES FOR STEADY OUTPUT,1987-06-18,"LUSAKA, June 18",zambia,1
+Q12,test,copper production,March 1987,Chile,19781,CIPEC STUDYING COPPER MARKET BACKWARDATION,1987-06-29,"PARIS, June 29",france,1
+Q13,test,palm oil prices,March 1987,Malaysia,274,INDONESIAN PALM OIL OUTPUT EXPECTED TO RISE,1987-03-02,"JAKARTA, March 2",indonesia,1
+Q13,test,palm oil prices,March 1987,Malaysia,332,PAKISTAN TO TENDER FOR RBD PALM OIL,1987-03-02,"LONDON, March 2",uk pakistan,1
+Q13,test,palm oil prices,March 1987,Malaysia,885,MALAYSIA RAISES DUTY ON PROCESSED PALM OIL,1987-03-03,"KUALA LUMPUR, March 3",malaysia,2
+Q13,test,palm oil prices,March 1987,Malaysia,944,PAKISTAN TO RETENDER FOR RBD PALM OIL TOMORROW,1987-03-03,"LONDON, March 3",uk pakistan,1
+Q13,test,palm oil prices,March 1987,Malaysia,4138,"PAKISTAN COULD IMPORT 100,000 TONNES OF PALM OIL",1987-03-12,"KARACHI, March 12",pakistan,2
+Q13,test,palm oil prices,March 1987,Malaysia,4650,INDIA IN COUNTERTRADE DEAL FOR MALAYSIAN PALM OIL,1987-03-13,"NEW DELHI, March 13",india malaysia,2
+Q13,test,palm oil prices,March 1987,Malaysia,5152,INDONESIA DENIES GIVING PALM OIL IMPORT LICENCES,1987-03-14,"JAKARTA, March 14",indonesia,1
+Q13,test,palm oil prices,March 1987,Malaysia,5218,MALAYSIAN CRUDE PALM OIL OUTPUT FALLS IN FEBRUARY,1987-03-16,"KUALA LUMPUR, March 16",malaysia,2
+Q13,test,palm oil prices,March 1987,Malaysia,5292,INDONESIA PLANS TO BUILD PALM OIL TERMINAL,1987-03-16,"JAKARTA, March 16",indonesia,1
+Q13,test,palm oil prices,March 1987,Malaysia,5315,"INDONESIA HAS IMPORTED PALM OIL, TRADERS SAY",1987-03-16,"LONDON, March 16",uk indonesia,1
+Q13,test,palm oil prices,March 1987,Malaysia,6344,"INDONESIA TO IMPORT PALM OIL, FEARS MAY SHORTAGE",1987-03-18,"JAKARTA, March 18",indonesia,1
+Q13,test,palm oil prices,March 1987,Malaysia,11778,MALAYSIA RAISES PALM OIL EXPORT DUTIES,1987-04-01,"KUALA LUMPUR, April 1",malaysia,2
+Q13,test,palm oil prices,March 1987,Malaysia,12746,PORLA CRUDE PALM OIL TRADE REPORT FOR APRIL 2,1987-04-03,"KUALA LUMPUR, April 3",malaysia,1
+Q13,test,palm oil prices,March 1987,Malaysia,13422,PORLA CRUDE PALM OIL TRADE REPORT FOR APRIL 6,1987-04-07,"KUALA LUMPUR, April 7",,1
+Q13,test,palm oil prices,March 1987,Malaysia,13467,Kuala lumpur palm oil clsg -april 7,1987-04-07,,,1
+Q13,test,palm oil prices,March 1987,Malaysia,13501,MALAYSIAN CRUDE PALM OIL FUTURES CLOSE OFF HIGHS,1987-04-07,"KUALA LUMPUR, April 7",,1
+Q13,test,palm oil prices,March 1987,Malaysia,13514,Malaysian palm oil - april 7,1987-04-07,,,1
+Q13,test,palm oil prices,March 1987,Malaysia,13517,MALAYSIAN CRUDE PALM OIL CLOSES BELOW HIGHS,1987-04-07,"KUALA LUMPUR, April 7",,1
+Q13,test,palm oil prices,March 1987,Malaysia,13738,PALM OIL OUTPUT SEEN DROPPING SHARPLY - OIL WORLD,1987-04-07,"HAMBURG, April 7",west-germany malaysia indonesia,1
+Q13,test,palm oil prices,March 1987,Malaysia,14892,MALAYSIA MAY NOT MEET 1987 OIL PALM TARGET,1987-04-08,"KUALA LUMPUR, April 8",malaysia,1
+Q13,test,palm oil prices,March 1987,Malaysia,16945,PAKISTAN RETENDERS TODAY FOR RBD PALM OIL - TRADE,1987-04-21,"LONDON, April 21",uk pakistan,1
+Q13,test,palm oil prices,March 1987,Malaysia,18781,"GROWTH OF PALM OIL USE SET TO SLOW, OUTPUT TO RISE",1987-06-18,"ANTWERP, June 18",belgium malaysia indonesia,1
+Q14,test,bank earnings,,New York,696,DIAGNOSTIC PRODUCTS <DPCZ> SEES EARNINGS GROWTH,1987-03-02,"NEW YORK, March 2",usa,0
+Q14,test,bank earnings,,New York,1047,PHARMACIA FORECASTS HIGHER 1987 EARNINGS,1987-03-03,"STOCKHOLM, March 3",usa,0
+Q14,test,bank earnings,,New York,1718,PACTEL <PAC> SEES EARNINGS GROWTH,1987-03-04,"New York, march 4",usa,0
+Q14,test,bank earnings,,New York,1758,(CORRECTION) - SHAW'S SUPERMARKETS EARNINGS,1987-03-04,,usa,0
+Q14,test,bank earnings,,New York,2260,PRUDENTIAL INSURANCE YEAR EARNINGS,1987-03-05,"NEWARK, N.J., MARCH 5",usa,1
+Q14,test,bank earnings,,New York,2366,OPPENHEIMER RAISES NWA <NWA> EARNINGS ESTIMATE,1987-03-05,"NEW YORK, March 5",usa,0
+Q14,test,bank earnings,,New York,3029,BANKING TRADE GROUP SAYS BANK PROFITS DOWN,1987-03-09,"WASHINGTON, March 9",usa,1
+Q14,test,bank earnings,,New York,3269,CANADIAN PACIFIC (CP) CONFIRMS EARNINGS,1987-03-09,"MONTREAL, March 9",canada,0
+Q14,test,bank earnings,,New York,3271,FORD <F> SHARES RISE ON HIGHER EARNING ESTIMATE,1987-03-09,"NEW YORK, MARCH 9",usa,0
+Q14,test,bank earnings,,New York,4074,JAPANESE CORPORATE EARNINGS RECOVERY PREDICTED,1987-03-12,"TOKYO, March 12",japan,0
+Q14,test,bank earnings,,New York,4266,BRITISH TELECOM CAUTIOUS ON EARNINGS PROSPECTS,1987-03-12,"LONDON, March 12",uk,0
+Q14,test,bank earnings,,New York,6376,SONY FORESEES CONTINUED SLUMP IN EARNINGS,1987-03-18,"TOKYO, March 18",japan,0
+Q14,test,bank earnings,,New York,7427,ASEA GROUP <ASEAY> SEES FLAT 1987 EARNINGS,1987-03-19,"NEW YORK, March 19",usa sweden,0
+Q14,test,bank earnings,,New York,7514,LASER <LSER> SEES IMPACT FROM SUIT ON EARNINGS,1987-03-19,"NEW YORK, March 19",usa,0
+Q14,test,bank earnings,,New York,7576,STANDARD BANK UNABLE TO MAKE EARNINGS FORECAST,1987-03-20,"JOHANNESBURG, March 20",south-africa,1
+Q14,test,bank earnings,,New York,7939,NAVISTAR <NAV> UP ON HIGHER EARNINGS OPINION,1987-03-20,"NEW YORK, MARCH 20",usa,0
+Q14,test,bank earnings,,New York,9373,HOVNANIAN ENTERPRISES <HOV> EARNINGS TO RISE,1987-03-25,"PHOENIX, March 25",usa,0
+Q14,test,bank earnings,,New York,9939,BANK OF BOSTON EXPECTS 1ST QTR EARNINGS FROM 90 CTS TO 1.00 DLRS/SHR VS 79 CTS,1987-03-26,,,1
+Q14,test,bank earnings,,New York,9952,NORCEN SEES IMPROVEMENT IN 1987 EARNINGS,1987-03-26,"CALGARY, Alberta, March 26",canada,0
+Q14,test,bank earnings,,New York,10445,WESTINGHOUSE <WX> SEES HIGHER EARNINGS GROWTH,1987-03-27,"NEW YORK, MARCH 27",usa,0
+Q14,test,bank earnings,,New York,10833,REGENCY CRUISTS <SHIP> CORRECTS EARNINGS,1987-03-30,"NEW YORK, March 30",usa,0
+Q14,test,bank earnings,,New York,11049,METROMAIL <MTMA> PREDICTS FLAT EARNINGS,1987-03-30,"LINCOLN, Neb., March 30",usa,0
+Q14,test,bank earnings,,New York,11637,1ST CENTRAL FINANCIAL <FCC> SEES HIGHER EARNINGS,1987-03-31,"NEW YORK, March 31",usa,1
+Q14,test,bank earnings,,New York,12050,ARCO <ARC> UP ON HIGHER EARNINGS ESTIMATE,1987-04-01,"NEW YORK, April 1",usa,0
+Q14,test,bank earnings,,New York,12216,SNET <SNG> SEES GOOD 1987 EARNINGS,1987-04-01,"NEW YORK, April 1",usa,0
+Q14,test,bank earnings,,New York,13191,U.S. COMPANY EARNINGS HIGHLIGHTS,1987-04-03,"New York, april 3",usa,1
+Q14,test,bank earnings,,New York,15121,MONTEDISON'S AGRIMONT UNIT 1986 EARNINGS,1987-04-08,"NEW YORK, April 8",usa italy,0
+Q14,test,bank earnings,,New York,15240,HARTMARX <HMX> TARGETS EARNINGS GROWTH,1987-04-08,"CHICAGO, April 8",usa,0
+Q14,test,bank earnings,,New York,15314,UNITED TECH <UTX> SEES NO EARNINGS IMPACT,1987-04-08,"HARTFORD, Conn., April 8",usa,0
+Q14,test,bank earnings,,New York,16312,IRVING BANK <V> CITES LOANS IN EARNING DECLINE,1987-04-13,"NEW YORK , April 13",usa,2
+Q14,test,bank earnings,,New York,16611,AMERICAN CENTURY <ACT> RESTATES EARNINGS,1987-04-13,"SAN ANTONIO, Tex., April 13",usa,0
+Q14,test,bank earnings,,New York,16944,ALCOA OF AUSTRALIA REPORTS INCREASED EARNINGS,1987-04-21,"MELBOURNE, April 21",australia,0
+Q14,test,bank earnings,,New York,17014,BANKERS TRUST <BT> TIES NET TO CURRENCY EARNINGS,1987-04-21,"NEW YORK, April 21",usa,2
+Q14,test,bank earnings,,New York,18666,BELL AND HOWELL SAYS IT SEES EARNINGS PER SHARE GROWTH OF 12-15 PCT THROUGH 1990,1987-06-18,,,0
+Q14,test,bank earnings,,New York,19305,FEDERAL CO PREDICTS RECORD EARNINGS PER SHARE 4.25-4.50 DLRS FISCAL 1987.,1987-06-19,,,0
+Q14,test,bank earnings,,New York,19326,FEDERAL CO <FFF> PREDICTS RECORD 1987 EARNINGS,1987-06-19,"NEW YORK, June 19",usa,0
+Q14,test,bank earnings,,New York,19723,HOVNANIAN ENTERPRISES INC <HOV> QTR EARNINGS,1987-06-29,"NEW YORK, June 29",usa,0
+Q14,test,bank earnings,,New York,19928,HARTMARX <HMX> SEES RECORD EARNINGS,1987-06-29,"CHICAGO, June 29",usa,0
+Q14,test,bank earnings,,New York,19958,SCOTT PAPER <SPP> SEES IMPROVED EARNINGS,1987-06-29,"NEW YORK, June 29",usa,0
+Q14,test,bank earnings,,New York,20346,GREAT WESTERN <GWF> SEES LOWER 12 MTH EARNINGS,1987-10-20,"BEVERLY HILLS, Calif., Oct 20",usa,1
+Q14,test,bank earnings,,New York,20577,TOLLAND BANK <TOBK.O> SETS QUARTERLY,1987-10-20,"TOLLAND, Conn., Oct 20",usa,1
+Q15,test,sugar exports,April 1987,,105,SUGAR QUOTA IMPORTS DETAILED -- USDA,1987-02-26,"WASHINGTON, Feb 26",usa,1
+Q15,test,sugar exports,April 1987,,684,CUBA TELLS TRADERS SUGAR EXPORTS MAY BE DELAYED,1987-03-02,"LONDON, March 2",uk cuba ussr brazil syria,1
+Q15,test,sugar exports,April 1987,,1537,EC COMMISSION DETAILS SUGAR TENDER,1987-03-04,"BRUSSELS, March 4",belgium uk netherlands denmark west-germany,1
+Q15,test,sugar exports,April 1987,,2760,INDIA AGAIN IN MARKET FOR SUGAR - TRADE,1987-03-06,"LONDON, March 6",uk india,1
+Q15,test,sugar exports,April 1987,,3228,EC SUGAR IMPORT LEVIES,1987-03-09,"BRUSSELS, MARch 9",belgium,1
+Q15,test,sugar exports,April 1987,,3639,THAI SUGAR PRODUCTION INCREASES,1987-03-11,"LONDON, March 11",thailand uk,1
+Q15,test,sugar exports,April 1987,,5175,NO TAIWAN SUGAR EXPORTS EXPECTED THIS YEAR,1987-03-15,"TAIPEI, March 16",taiwan,1
+Q15,test,sugar exports,April 1987,,7512,INTERNATIONAL SUGAR PACT TO BE RENEGOTIATED,1987-03-19,"LONDON, March 19",uk,1
+Q15,test,sugar exports,April 1987,,9304,"EC EXPORT LICENCES FOR 59,000 TONNES WHITE SUGAR AT REBATE 45.678 ECUS - FRENCH TRADERS",1987-03-25,,,1
+Q15,test,sugar exports,April 1987,,9349,EC COMMISSION DETAILS SUGAR TENDER,1987-03-25,"BRUSSELS, March 25",belgium west-germany denmark uk france,1
+Q15,test,sugar exports,April 1987,,9941,LIBYA REPORTEDLY BOUGHT WHITE SUGAR,1987-03-26,"****LONDON, March 26",uk libya,1
+Q15,test,sugar exports,April 1987,,11230,MAURITIAN SUGAR EXPORTS FALL IN FEBRUARY,1987-03-31,"LONDON, March 31",mauritius uk,1
+Q15,test,sugar exports,April 1987,,11826,SUGAR TRADERS FORECAST LIKELY EC SUGAR REBATE,1987-04-01,"LONDON, April 1",uk,2
+Q15,test,sugar exports,April 1987,,12003,KAINES CONFIRMS WHITE SUGAR SALES TO INDIA,1987-04-01,"LONDON, April 1",uk india,2
+Q15,test,sugar exports,April 1987,,12117,EC SUGAR IMPORT LEVIES,1987-04-01,"BRUSSELS, April 1",belgium,1
+Q15,test,sugar exports,April 1987,,12174,LONDON SUGAR FREIGHTS,1987-04-01,"LONDON, April 1 - ENQUIRIES",uk,1
+Q15,test,sugar exports,April 1987,,12415,SUGAR OFFERED TO DUTCH INTERVENTION REFUSED,1987-04-02,"ROTTERDAM, April 2",netherlands,1
+Q15,test,sugar exports,April 1987,,12690,U.S. SUGAR PRODUCT AMENDMENT UNLIKELY TO SURVIVE,1987-04-02,"WASHINGTON, April 2",usa canada,1
+Q15,test,sugar exports,April 1987,,12760,LONDON SUGAR OPENS STEADY BUT QUIET,1987-04-03,"LONDON, April 3",uk,1
+Q15,test,sugar exports,April 1987,,12790,BEGHIN-SAY NOT PLANNING TO WITHDRAW SUGAR,1987-04-03,"PARIS, April 3",france,1
+Q15,test,sugar exports,April 1987,,13198,RIO DE JANEIRO - IBC closes export registrations - exporters.,1987-04-03,,brazil,0
+Q15,test,sugar exports,April 1987,,13201,IBC CLOSES EXPORT REGISTRATIONS - EXPORTERS,1987-04-03,"RIO DE JANEIRO, April 3",brazil,0
+Q15,test,sugar exports,April 1987,,13286,"INDONESIA IMPORTS 12,000 TONNES CUBAN SUGAR",1987-04-06,"JAKARTA, April 6",indonesia cuba,2
+Q15,test,sugar exports,April 1987,,13454,LONDON SUGAR OPENS SLIGHTLY EASIER,1987-04-07,"LONDON, April 7",,1
+Q15,test,sugar exports,April 1987,,13477,TATE LYLE SUGAR EXPORT - APR 7,1987-04-07,,,2
+Q15,test,sugar exports,April 1987,,13916,NY SUGAR 11 1030,1987-04-07,,,0
+Q15,test,sugar exports,April 1987,,14002,NY SUGAR 11 1100,1987-04-07,,,0
+Q15,test,sugar exports,April 1987,,14113,NY SUGAR 11 1130,1987-04-07,,,0
+Q15,test,sugar exports,April 1987,,14299,EC SUGAR IMPORT LEVIES,1987-04-07,"BRUSSELS, APRil 7",,1
+Q15,test,sugar exports,April 1987,,14682,N.Y. SUGAR FREIGHTS - April 7,1987-04-07,,usa,0
+Q15,test,sugar exports,April 1987,,15017,EC COMMISSION DETAILS SUGAR TENDER,1987-04-08,"BRUSSELS, April 8",belgium france west-germany spain denmark,2
+Q15,test,sugar exports,April 1987,,15727,LONDON SUGAR FREIGHTS,1987-04-09,"LONDON, April 9 - FIXTURES",uk,1
+Q15,test,sugar exports,April 1987,,15890,SEASONAL EXPORTS REPORTED BY U.S. EXPORTERS,1987-04-09,"WASHINGTON, April 9",usa,1
+Q15,test,sugar exports,April 1987,,16093,SMUGGLING BLAMED FOR CLOSURE OF HAITIAN SUGAR FIRM,1987-04-11,"PORT-AU-PRINCE, April 11",haiti,1
+Q15,test,sugar exports,April 1987,,17140,GERMAN INTERVENTION SUGAR FOR EXPORT - LDN TRADE,1987-04-24,"LONDON, April 24",uk west-germany,2
+T1,train,natural gas prices,March 1987,Canada,799,BURLINGTON'S EL PASO UNIT<BNI> FILES GAS PRICES,1987-03-02,"EL PASO, TEXAS, March 2",usa,1
+T1,train,natural gas prices,March 1987,Canada,1619,STANDARD OIL <SRD> IN TEXAS NATURAL GAS FIND,1987-03-04,"HOUSTON, March 4",usa,1
+T1,train,natural gas prices,March 1987,Canada,2923,U.N. ISSUES REPORT ON NATURAL GAS CLAUSES,1987-03-06,"UNITED NATIONS, March 6",,1
+T1,train,natural gas prices,March 1987,Canada,3787,CONSOLIDATED NATURAL GAS CO <CNG> IN PAYOUT,1987-03-11,"PITTSBURGH, March 11",usa,0
+T1,train,natural gas prices,March 1987,Canada,4962,MOBIL <MOB> ADDS NATURAL GAS RESERVES IN 1986,1987-03-13,"NEW YORK, March 13",usa,1
+T1,train,natural gas prices,March 1987,Canada,6560,CONSOLIDATED NATURAL GAS <CNG> CREATES UNIT,1987-03-18,"PITTSBURGH, March 18",usa,1
+T1,train,natural gas prices,March 1987,Canada,6650,AMOCO SAID WELL OFF TRINIDAD FLOWS 53 MLN CUBIC FEET NATURAL GAS DAILY,1987-03-18,,,1
+T1,train,natural gas prices,March 1987,Canada,6660,AMOCO <AN> IN NATURAL GAS FIND OFF TRINIDAD,1987-03-18,"HOUSTON, March 18",usa trinidad-tobago,1
+T1,train,natural gas prices,March 1987,Canada,6688,VALERO NATURAL GAS <VLP> OFFERING UNDERWAY,1987-03-18,"SAN ANTONIO, Texas, March 18",usa,0
+T1,train,natural gas prices,March 1987,Canada,6692,DELTA NATURAL GAS <DGAS> SELLS DEBENTURES,1987-03-18,"NEW YORK, March 18",usa,0
+T1,train,natural gas prices,March 1987,Canada,6712,CONSOLIDATED NATURAL <CNG> FORMS TRADING UNIT,1987-03-18,"PITTSBURGH, March 18",usa,1
+T1,train,natural gas prices,March 1987,Canada,8041,NATURAL GAS SEEN RECAPTURING SOME MARKET SHARE,1987-03-20,"NEW YORK, March 17",usa,1
+T1,train,natural gas prices,March 1987,Canada,10521,NOBLE AFFILIATES <NBL> FINDS NATURAL GAS,1987-03-27,"ARDMORE, Okla., March 27",usa,1
+T1,train,natural gas prices,March 1987,Canada,12728,COOPER BASIN NATURAL GAS RESERVES UPGRADED,1987-04-03,"ADELAIDE, April 3",australia,1
+T1,train,natural gas prices,March 1987,Canada,15322,U.S.SENATE LIFTS SOME BANS ON NATURAL GAS,1987-04-08,"WASHINGTON, April 8",usa,1
+T1,train,natural gas prices,March 1987,Canada,16916,NORTHWEST NATURAL GAS CO <NWNG.O> 1ST QTR NET,1987-04-17,"PORTLAND, ORE., April 17",usa,0
+T1,train,natural gas prices,March 1987,Canada,16966,CSR MAKES SIGNIFICANT QUEENSLAND NATURAL GAS FIND,1987-04-21,"BRISBANE, April 21",australia,1
+T1,train,natural gas prices,March 1987,Canada,18739,MOBIL <MOB> HAS NORTH SEA NATURAL GAS FIND,1987-06-18,"NEW YORK, June 18",usa,1
+T1,train,natural gas prices,March 1987,Canada,18784,VALERO NATURAL GAS <VLP> SETS INITIAL PAYOUT,1987-06-18,"SAN ANTONIO, Texas, June 18",usa,0
+T1,train,natural gas prices,March 1987,Canada,19463,TENNECO TO BECOME OPEN ACCESS TRANSPORTER OF NATURAL GAS,1987-06-19,,,1
+T1,train,natural gas prices,March 1987,Canada,20578,VALERO NATURAL GAS PARTNERS LP <VLP> SETS PAYOUT,1987-10-20,"SAN ANTONIO, Texas, Oct 20",usa,0
+T2,train,tin council debts,March 1987,London,656,U.S. SAYS TIN DISPOSALS WILL NOT AFFECT ACCORD,1987-03-02,"WASHINGTON, March 2",,1
+T2,train,tin council debts,March 1987,London,688,(RPT) U.S. SAYS TIN DISPOSALS WILL NOT AFFECT ACCORD,1987-03-02,"WASHINGTON, March 2",usa,1
+T2,train,tin council debts,March 1987,London,842,ICO COUNCIL ENDS IN FAILURE TO AGREE QUOTAS,1987-03-02,"LONDON, March 2",uk,0
+T2,train,tin council debts,March 1987,London,928,COUNCIL OF EUROPE ISSUES LUXEMBOURG FRANC BOND,1987-03-03,"LUXEMBOURG, March 3",belgium,0
+T2,train,tin council debts,March 1987,London,1675,GATT COUNCIL DEFERS DECISION ON SEMICONDUCTORS,1987-03-04,"GENEVA, March 4",usa japan,0
+T2,train,tin council debts,March 1987,London,1845,U.S. CABINET COUNCIL SET TO MULL FARM ISSUES,1987-03-04,"WASHINGTON, March 4",usa ussr,0
+T2,train,tin council debts,March 1987,London,1929,THAI TIN EXPORTS RISE IN JANUARY,1987-03-05,"BANGKOK, March 5",thailand singapore japan uk netherlands malaysia usa,1
+T2,train,tin council debts,March 1987,London,2857,LYNG SAYS NO DECISIONS TAKEN AT CABINET COUNCIL,1987-03-06,"WASHINGTON, March 6",usa ussr,0
+T2,train,tin council debts,March 1987,London,4122,BULLETIN SAYS TIN PRICE MAY RISE TO 20 RINGGIT,1987-03-12,"KUALA LUMPUR, March 12",malaysia,1
+T2,train,tin council debts,March 1987,London,8415,TIN PACT SPECIAL SESSION THIS WEEK ROUTINE,1987-03-23,"LONDON, March 23",uk,2
+T2,train,tin council debts,March 1987,London,8416,TIN COUNCIL WINDING-UP VERDICT APPEALED,1987-03-23,"LONDON, March 23",uk,2
+T2,train,tin council debts,March 1987,London,8453,FRENCH ECONOMIC COUNCIL PESSIMISTIC ON 1987 GROWTH,1987-03-23,"PARIS, March 23",france,0
+T2,train,tin council debts,March 1987,London,8933,TIN PACT EXTENSION LIKELY - ITC DELEGATES,1987-03-24,"LONDON, March 24",uk,2
+T2,train,tin council debts,March 1987,London,9559,COCOA COUNCIL CHAIRMAN SEEKS BUFFER COMPROMISE,1987-03-25,"LONDON, March 25",uk,0
+T2,train,tin council debts,March 1987,London,9953,COCOA COUNCIL HEAD TO PRESENT BUFFER COMPROMISE,1987-03-26,"LONDON, March 26",uk belgium,0
+T2,train,tin council debts,March 1987,London,10013,LLOYD'S APPOINTS NEW OUTSIDE COUNCIL MEMBERS,1987-03-26,"LONDON, March 26",uk,0
+T2,train,tin council debts,March 1987,London,10332,THAI TIN EXPORTS FALL IN FEBRUARY,1987-03-27,"BANGKOK, March 27",thailand,1
+T2,train,tin council debts,March 1987,London,10505,ICCO COUNCIL AGREES COCOA BUFFER STOCK RULES,1987-03-27,"LONDON, March 27",uk,0
+T2,train,tin council debts,March 1987,London,10586,COCOA COUNCIL MEETING ENDS AFTER AGREEING RULES,1987-03-27,"LONDON, March 27",uk,0
+T2,train,tin council debts,March 1987,London,10613,IVORIAN CHOSEN COCOA COUNCIL EXECUTIVE DIRECTOR,1987-03-28,"LONDON, March 28",uk,0
+T2,train,tin council debts,March 1987,London,13275,SUBROTO SAYS EXTENSION OF TIN PACT IS UNREALISTIC,1987-04-06,"JAKARTA, April 6",indonesia,1
+T2,train,tin council debts,March 1987,London,13314,KUALA LUMPUR TIN PRICE CLOSES UNCHANGED,1987-04-07,"KUALA LUMPUR, April 7",,1
+T2,train,tin council debts,March 1987,London,14877,"EC MAINLY FOR TIN EXTENSION, NO U.K. STAND TAKEN",1987-04-08,"BRUSSELS, April 8",belgium uk spain portugal,1
+T2,train,tin council debts,March 1987,London,15219,TALKS CONTINUE ON TIN AGREEMENT EXTENSION,1987-04-08,"LONDON, April 8",uk,1
+T2,train,tin council debts,March 1987,London,15624,SPOT TIN EASIER ON EUROPEAN FREE MARKET,1987-04-09,"LONDON, April 9",uk,1
+T2,train,tin council debts,March 1987,London,15817,CONSENSUS SEEN ON TIN PACT EXTENSION,1987-04-09,"LONDON, April 9",uk,1
+T2,train,tin council debts,March 1987,London,17311,TIN PACT EXTENDED FOR TWO YEARS,1987-04-27,"LONDON, April 27",uk,1
+T2,train,tin council debts,March 1987,London,17650,GM <GM> UAW COUNCIL OPENS SESSION,1987-06-01,"DETROIT, June 1",usa,0
+T2,train,tin council debts,March 1987,London,17731,TIN TRADERS' RESPONSE MUTED TO KL FUTURES MARKET,1987-06-01,"LONDON, June 1",uk japan malaysia brazil china,1
+T2,train,tin council debts,March 1987,London,18924,ITC CONTESTS USE OF DOCUMENTS AS COURT EVIDENCE,1987-06-18,"LONDON, June 18",uk,1
+T2,train,tin council debts,March 1987,London,19065,THAI SMELTER FACES TIN CONCENTRATE SUPPLY SHORTAGE,1987-06-19,"BANGKOK, June 19",thailand,1
+T2,train,tin council debts,March 1987,London,20079,INRO COUNCIL MEETING ADJOURNED UNTIL THURSDAY,1987-10-20,"KUALA LUMPUR, Oct 20",malaysia,0
+T2,train,tin council debts,March 1987,London,20458,TIN COUNCIL ALLOWED APPEAL ON USE OF DOCUMENTS,1987-10-20,"LONDON, Oct 20",uk,1
+T3,train,grain shipments,June 1987,Rotterdam,106,GRAIN SHIPS LOADING AT PORTLAND,1987-02-26,"PORTLAND, Feb 26",usa,1
+T3,train,grain shipments,June 1987,Rotterdam,3256,LONDON GRAIN FREIGHTS,1987-03-09,"LONDON, March 9 - FIXTURE",uk,1
+T3,train,grain shipments,June 1987,Rotterdam,3386,GRAIN SHIPS LOADING AT PORTLAND,1987-03-09,"PORTLAND, March 9",usa,1
+T3,train,grain shipments,June 1987,Rotterdam,7154,USDA ASKS TIGHT INSECT RULES FOR GRAIN SHIPMENTS,1987-03-19,"WASHINGTON, March 19",usa,1
+T3,train,grain shipments,June 1987,Rotterdam,7447,MAJOR HOME APPLIANCE SHIPMENTS UP IN FEBRUARY,1987-03-19,"CHICAGO, March 19",usa,0
+T3,train,grain shipments,June 1987,Rotterdam,7552,PHILIPPINE COPPER SMELTER FACES SHIPMENT DELAYS,1987-03-20,"MANILA, March 20",philippines usa,0
+T3,train,grain shipments,June 1987,Rotterdam,7960,CANADIAN MANUFACTURING SHIPMENTS FALL IN MONTH,1987-03-20,"OTTAWA, March 20",canada,0
+T3,train,grain shipments,June 1987,Rotterdam,8233,HEWLETT-PACKARD <HWP> BEGINS TEST SHIPMENTS,1987-03-23,"NEW YORK, March 23",usa,0
+T3,train,grain shipments,June 1987,Rotterdam,8250,MYLES <MYLX> RESUMES SHIPMENTS TO CUSTOMER,1987-03-23,"MIMAI, March 23",usa,0
+T3,train,grain shipments,June 1987,Rotterdam,9554,CANADA MAY MONITOR STEEL SHIPMENTS,1987-03-25,"OTTAWA, March 26",usa canada taiwan south-korea,0
+T3,train,grain shipments,June 1987,Rotterdam,9782,IWC LIFTS WORLD GRAIN OUTPUT ESTIMATE TO RECORD,1987-03-26,"LONDON, March 26",uk canada usa ussr,1
+T3,train,grain shipments,June 1987,Rotterdam,10096,PDA ENGINEERING <PDAS> HALTS SOFTWARE SHIPMENTS,1987-03-26,"COSTA MESA, Calif., March 26",usa,0
+T3,train,grain shipments,June 1987,Rotterdam,10172,NO GRAIN SHIPMENTS TO THE USSR -- USDA,1987-03-26,"WASHINGTON, March 26",usa ussr,1
+T3,train,grain shipments,June 1987,Rotterdam,11316,SOVIET UNION FEATURES IN U.K. GRAIN EXPORTS,1987-03-31,"LONDON, March 31",ussr uk,1
+T3,train,grain shipments,June 1987,Rotterdam,11694,HONDURAS SEEKING VESSELS FOR BULK WHEAT SHIPMENT,1987-03-31,"WASHINGTON, March 31",usa honduras,1
+T3,train,grain shipments,June 1987,Rotterdam,11911,ARGENTINE GRAIN SHIPPING SITUATION,1987-04-01,"BUENOS AIRES, April 1",argentina,1
+T3,train,grain shipments,June 1987,Rotterdam,12224,ARGENTINE VEGETABLE OIL SHIPMENTS IN 1986,1987-04-01,"BUENOS AIRES, Apr 1",argentina,1
+T3,train,grain shipments,June 1987,Rotterdam,12254,ARGENTINE SUBPRODUCTS SHIPMENTS IN 1986,1987-04-01,"BUENOS AIRES, Apr 1",argentina netherlands belgium italy czechoslovakia cuba iran west-germany bulgaria spain,1
+T3,train,grain shipments,June 1987,Rotterdam,12327,GRAIN SHIPS LOADING AT PORTLAND,1987-04-01,"PORTLAND, April 1",usa,1
+T3,train,grain shipments,June 1987,Rotterdam,12428,U.K. GRAIN EXPORTS CONTINUE TO RISE SHARPLY,1987-04-02,"LONDON, April 2",uk,1
+T3,train,grain shipments,June 1987,Rotterdam,12711,GRAIN SHIPMENTS TO THE USSR -- USDA,1987-04-02,"WASHINGTON, April 2",usa ussr,1
+T3,train,grain shipments,June 1987,Rotterdam,12802,LONDON GRAINS SEES WHEAT RECOVER FROM LOWS,1987-04-03,"LONDON, April 3",uk,1
+T3,train,grain shipments,June 1987,Rotterdam,12976,CUSTOMS LEVIES BOND ON JAPANESE SHIPMENTS,1987-04-03,"WASHINGTON, April 3",usa japan,0
+T3,train,grain shipments,June 1987,Rotterdam,13120,GRAIN SHIPS LOADING AT PORTLAND,1987-04-03,"PORTLAND, April 3",usa,1
+T3,train,grain shipments,June 1987,Rotterdam,13162,ARGENTINE GRAIN SHIPMENTS IN THE WEEK TO APRIL 1,1987-04-03,"BUENOS AIRES, April 3",argentina,1
+T3,train,grain shipments,June 1987,Rotterdam,13503,LONDON COCOA SHIPMENTS MIDDAY - APR 7,1987-04-07,,,0
+T3,train,grain shipments,June 1987,Rotterdam,13636,LONDON GRAINS SEE FURTHER NEARBY WHEAT GAINS,1987-04-07,"LONDON, April 7",,1
+T3,train,grain shipments,June 1987,Rotterdam,13906,LIVERPOOL COTTON SHIPMENTS APR 7,1987-04-07,,,0
+T3,train,grain shipments,June 1987,Rotterdam,14108,LONDON COCOA SHIPMENTS CLOSING - APR 7,1987-04-07,,,0
+T3,train,grain shipments,June 1987,Rotterdam,14132,U.K. GRAIN FUTURES CLOSE STEADY TO FIRMER,1987-04-07,"LONDON, April 7",,1
+T3,train,grain shipments,June 1987,Rotterdam,14133,KANSAS CITY SHIPMENTS AND RECEIPTS,1987-04-07,As of April 7,,1
+T3,train,grain shipments,June 1987,Rotterdam,14153,EMERY AIR <EAF> MARCH SHIPMENTS RISE,1987-04-07,"WILTON, Conn., April 7",usa,0
+T3,train,grain shipments,June 1987,Rotterdam,14381,CHICAGO RECEIPTS AND SHIPMENTS FOR APRIL 7,1987-04-07,,,1
+T3,train,grain shipments,June 1987,Rotterdam,14520,CHICAGO CASH GRAIN,1987-04-07,"CHICAGO, APRIL 7",,1
+T3,train,grain shipments,June 1987,Rotterdam,14580,RICHMOND CASH GRAIN,1987-04-07,,,1
+T3,train,grain shipments,June 1987,Rotterdam,14688,GRAIN SHIPS LOADING AT PORTLAND,1987-04-07,"PORTLAND, April 7",usa,1
+T3,train,grain shipments,June 1987,Rotterdam,15531,LONDON FREIGHT MARKET FEATURES GRAIN OUT OF U.S.,1987-04-09,"LONDON, April 9",uk,1
+T3,train,grain shipments,June 1987,Rotterdam,15726,LONDON GRAIN FREIGHTS,1987-04-09,"LONDON, April 9 - FIXTURES - TBN",uk,1
+T3,train,grain shipments,June 1987,Rotterdam,15728,LONDON GRAIN FREIGHT ENQUIRIES,1987-04-09,"LONDON, April 9",uk,1
+T3,train,grain shipments,June 1987,Rotterdam,15942,GRAIN SHIPS LOADING AT PORTLAND,1987-04-09,"PORTLAND, April 9",usa,1
+T3,train,grain shipments,June 1987,Rotterdam,15999,GRAIN SHIPMENTS TO THE USSR -- USDA,1987-04-09,"WASHINGTON, April 9",usa ussr,1
+T3,train,grain shipments,June 1987,Rotterdam,17657,U.S. PROBES RJR <RJR> TAINTED TOBACCO SHIPMENTS,1987-06-01,"WASHINGTON, June 1",usa japan,0
