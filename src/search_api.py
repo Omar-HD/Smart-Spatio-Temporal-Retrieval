@@ -30,6 +30,9 @@ def ranked_search(
 ):
     if not (text.strip() or time.strip() or place.strip()):
         raise HTTPException(status_code=422, detail="Give at least one of text, time or place.")
-    result = search(text, time, place, variant, size)
+    try:
+        result = search(text, time, place, variant, size)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
     result["query"]["size"] = size
     return result

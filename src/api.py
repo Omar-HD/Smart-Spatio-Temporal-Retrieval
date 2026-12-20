@@ -10,6 +10,7 @@ from fastapi.staticfiles import StaticFiles
 from .autocomplete import get_suggestions
 from .create_index import INDEX, es
 from .georeferences import get_top_georeferences
+from .query_parser import parse_place, parse_time
 from .search_api import router as search_router
 from .timeline import get_documents_over_time
 
@@ -87,7 +88,8 @@ def georeferences():
     return get_top_georeferences()
 
 
-# Task 5d: Accept optional normalized text, date and location filters.
+# Task 5d: Accept the same text/time/place tuple as ranked retrieval.
+# Explicit dates and coordinates remain available for precise filtering.
 @app.get("/api/timeline", tags=["Analytics"])
 def timeline(
     text: str = Query(default="", max_length=500),
@@ -95,16 +97,45 @@ def timeline(
     end_date: date | None = None,
     lat: float | None = Query(default=None, ge=-90, le=90),
     lon: float | None = Query(default=None, ge=-180, le=180),
-    radius_km: float = Query(default=500, gt=0, le=20000)
+    radius_km: float = Query(default=500, gt=0, le=20000),
+    time: str = Query(default="", max_length=100),
+    place: str = Query(default="", max_length=200)
 ):
     try:
-        return get_documents_over_time(
+        start = start_date.isoformat() if start_date else None
+        end = end_date.isoformat() if end_date else None
+
+        # Reject ambiguous combinations instead of silently ignoring a filter.
+        if time.strip() and (start or end):
+            raise ValueError("Use a time expression or explicit dates, not both.")
+        if place.strip() and (lat is not None or lon is not None):
+            raise ValueError("Use a place name or coordinates, not both.")
+        if time.strip():
+            period = parse_time(time)
+            if not period:
+                raise ValueError("Could not interpret the time expression.")
+            start, end = period["gte"], period["lte"]
+        if place.strip():
+            point = parse_place(place)
+            if not point:
+                raise ValueError("Could not resolve the place. Try coordinates instead.")
+            lat, lon = point["lat"], point["lon"]
+
+        result = get_documents_over_time(
             text=text,
-            start_date=start_date.isoformat() if start_date else None,
-            end_date=end_date.isoformat() if end_date else None,
+            start_date=start,
+            end_date=end,
             lat=lat,
             lon=lon,
             radius_km=radius_km
         )
-    except ValueError as exc:
+        result["filters"] = {
+            "text": text.strip(),
+            "start_date": start,
+            "end_date": end,
+            "point": {"lat": lat, "lon": lon} if lat is not None else None,
+            "radius_km": radius_km if lat is not None else None
+        }
+        return result
+    except (ValueError, OverflowError) as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc

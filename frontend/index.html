@@ -26,9 +26,31 @@
       <div>
         <p class="eyebrow">Reuters-21578 collection</p>
         <h1>Explore the news archive.</h1>
-        <p class="muted">Find articles by title, discover the places mentioned, and explore how news coverage changes over time.</p>
+        <p class="muted">Find articles by topic, time, place or title, and explore how news coverage changes over time.</p>
       </div>
       <div class="hero-stat"><span>Indexed articles</span><strong id="document-count">—</strong><small id="collection-status">Connecting to Elasticsearch</small></div>
+    </section>
+    <section class="panel ranked-panel" aria-labelledby="ranked-heading">
+      <div class="section-heading"><div><h2 id="ranked-heading">Ranked search</h2><p>Search by what happened, when and where. Supply at least one field.</p></div></div>
+      <form id="ranked-form">
+        <div class="form-grid">
+          <div class="wide"><label for="ranked-text">What · Text</label><input id="ranked-text" name="text" type="search" maxlength="500" placeholder="e.g. oil prices OPEC"></div>
+          <div><label for="ranked-time">When · Time</label><input id="ranked-time" name="time" maxlength="100" placeholder="e.g. March 1987"></div>
+          <div><label for="ranked-place">Where · Place</label><input id="ranked-place" name="place" maxlength="200" placeholder="e.g. Persian Gulf"></div>
+          <div class="wide"><label for="ranked-variant">Ranking method</label><select id="ranked-variant" name="variant">
+            <option value="D">D — All four signals (recommended)</option>
+            <option value="A">A — BM25 only</option>
+            <option value="B">B — BM25 + semantic</option>
+            <option value="C">C — BM25 + recency + localization</option>
+          </select></div>
+          <div><label for="ranked-size">Results</label><select id="ranked-size" name="size"><option>10</option><option>20</option><option>50</option></select></div>
+          <div class="ranked-actions"><button type="submit" id="ranked-submit">Search</button><button type="reset" class="secondary">Clear</button></div>
+        </div>
+        <p class="hint">Time and place affect ranking in C and D; they are not strict filters. Scores are not probabilities.</p>
+      </form>
+      <p class="notice" id="ranked-status" role="status"></p>
+      <p class="hint" id="ranked-resolved"></p>
+      <ol class="ranked-results" id="ranked-results" aria-label="Ranked search results"></ol>
     </section>
     <section class="panel search-panel" aria-labelledby="title-heading">
       <div class="section-heading"><div><h2 id="title-heading">Find an article</h2><p>Title autocomplete with spelling-error tolerance.</p></div><span class="tag">Title search</span></div>
@@ -36,7 +58,6 @@
       <input type="search" id="title-query" placeholder="Try cocoa, oil prices, or cocao" autocomplete="off" maxlength="200" aria-controls="suggestions">
       <p class="hint" id="suggestion-status" role="status">Type at least 3 characters to see suggestions.</p>
       <ul id="suggestions" class="suggestions"></ul>
-      <div class="integration-note"><strong>Ranked spatio-temporal search</strong><span>Integration pending the ranked retrieval service. Title search is available now.</span></div>
     </section>
 
     <section id="geography" class="section" aria-labelledby="geo-heading">
@@ -67,17 +88,20 @@
         <form id="timeline-form">
           <div class="form-grid">
             <div class="wide"><label for="text">Text query</label><input id="text" name="text" type="search" maxlength="500" placeholder="e.g. crude oil"></div>
+            <div><label for="timeline-time">Time expression</label><input id="timeline-time" name="time" maxlength="100" placeholder="e.g. April 1987"></div>
+            <div><label for="timeline-place">Place name</label><input id="timeline-place" name="place" maxlength="200" placeholder="e.g. Brazil"></div>
             <div><label for="start_date">From date</label><input id="start_date" name="start_date" type="date"></div>
             <div><label for="end_date">To date</label><input id="end_date" name="end_date" type="date"></div>
             <div><label for="lat">Latitude</label><input id="lat" name="lat" type="number" min="-90" max="90" step="any" placeholder="Optional"></div>
             <div><label for="lon">Longitude</label><input id="lon" name="lon" type="number" min="-180" max="180" step="any" placeholder="Optional"></div>
             <div><label for="radius_km">Radius (km)</label><input id="radius_km" name="radius_km" type="number" min="0.01" max="20000" step="any" value="500" required></div>
           </div>
-          <p class="hint">Leave both coordinates empty for all locations, or select a location from the map. Distances use each article's indexed geopoint.</p>
+          <p class="hint">Use a time expression or explicit dates, and a place name or coordinates (including map selection). Leave filters blank for the full archive. Distances use each article's indexed geopoint.</p>
           <div class="actions"><button type="submit">Apply filters</button><button type="reset" class="secondary">Reset</button></div>
         </form>
         <div class="chart-divider"></div>
         <div class="stats"><div><span>Matching documents</span><strong id="timeline-total">—</strong></div><div><span>Days with documents</span><strong id="active-days">—</strong></div><div><span>Peak day</span><strong id="peak-day">—</strong><small id="peak-count"></small></div></div>
+        <p id="timeline-resolved" class="hint"></p>
         <p id="timeline-status" class="hint" role="status">Loading daily counts…</p>
         <div class="chart"><canvas id="timeline-chart" role="img" aria-label="Daily publication histogram"></canvas></div>
         <p id="chart-detail" class="hint" aria-live="polite">Hover over a bar to see its date and count.</p>

@@ -7,10 +7,11 @@ const format = (value) => Number(value).toLocaleString("en-US");
 async function request(path, params = {}, signal) {
   const query = new URLSearchParams(params).toString();
   const response = await fetch(path + (query ? "?" + query : ""), { signal });
-  const data = await response.json();
+  const data = await response.json().catch(() => null);
   if (!response.ok) {
-    throw new Error(typeof data.detail === "string" ? data.detail : "Request failed (HTTP " + response.status + "). Check the filters.");
+    throw new Error(typeof data?.detail === "string" ? data.detail : "Request failed (HTTP " + response.status + "). Check the filters.");
   }
+  if (data === null) throw new Error("The server returned an invalid response.");
   return data;
 }
 
@@ -107,6 +108,77 @@ async function openArticle(id) {
 $("close-article").addEventListener("click", () => $("article-dialog").close());
 $("article-dialog").addEventListener("close", () => articleController?.abort());
 
+// Use Member 3's ranked retrieval API; never calculate or invent scores in the UI.
+let rankedController;
+function resolvedPoint(point) {
+  return point ? Number(point.lat).toFixed(3) + ", " + Number(point.lon).toFixed(3) : "";
+}
+
+function rankedRow(result, index) {
+  const row = element("li");
+  const details = element("div");
+  const title = element("button", result.title || "Untitled article", "result-title");
+  title.type = "button";
+  title.addEventListener("click", () => openArticle(result.id));
+  details.append(title, element("p", [
+    result.date?.slice(0, 10), result.dateline,
+    result.places?.length ? "Reuters places: " + result.places.join(", ") : "",
+    result.geopoint ? "Location: " + resolvedPoint(result.geopoint) : "",
+    "ID: " + result.id
+  ].filter(Boolean).join(" · "), "result-meta"));
+  row.append(element("span", String(index + 1).padStart(2, "0"), "result-rank"),
+    details, element("span", "Score " + Number(result.score).toFixed(3), "result-score"));
+  return row;
+}
+
+async function loadRanked() {
+  rankedController?.abort();
+  const params = Object.fromEntries([...new FormData($("ranked-form"))].map(([key, value]) => [key, value.trim()]));
+  $("ranked-results").replaceChildren();
+  $("ranked-resolved").textContent = "";
+  if (!params.text && !params.time && !params.place) {
+    $("ranked-submit").disabled = false;
+    status("ranked-status", "Enter at least one of text, time or place.", true);
+    return;
+  }
+  const controller = new AbortController();
+  rankedController = controller;
+  $("ranked-submit").disabled = true;
+  status("ranked-status", "Searching the archive… The first semantic query may take longer.");
+  try {
+    const data = await request("/api/search", params, controller.signal);
+    if (controller.signal.aborted) return;
+    const q = data.query;
+    const notes = ["Variant " + q.variant];
+    if (q.time.trim()) notes.push(q.time_range ? "Time: " + q.time_range.gte + " to " + q.time_range.lte : "Time could not be resolved");
+    if (q.place.trim()) notes.push(q.point ? "Place: " + resolvedPoint(q.point) : "Place could not be resolved");
+    if (["A", "B"].includes(q.variant) && (q.time.trim() || q.place.trim())) {
+      notes.push("This variant does not use time or place in ranking.");
+    }
+    if (!q.text.trim() && (["A", "B"].includes(q.variant) || (!q.time_range && !q.point))) {
+      notes.push("No query-specific ranking signal was applied.");
+    }
+    $("ranked-resolved").textContent = notes.join(" · ");
+    $("ranked-results").replaceChildren(...data.results.map(rankedRow));
+    status("ranked-status", data.results.length ? data.results.length + " ranked results — select a title to read the article." : "No results.");
+  } catch (error) {
+    if (!controller.signal.aborted) status("ranked-status", error.message, true);
+  } finally {
+    if (!controller.signal.aborted) $("ranked-submit").disabled = false;
+  }
+}
+$("ranked-form").addEventListener("submit", event => {
+  event.preventDefault();
+  loadRanked();
+});
+$("ranked-form").addEventListener("reset", () => {
+  rankedController?.abort();
+  $("ranked-submit").disabled = false;
+  $("ranked-results").replaceChildren();
+  $("ranked-resolved").textContent = "";
+  status("ranked-status", "");
+});
+
 // Plot the actual geocoded positions and show both mention and document counts.
 let map;
 let markerLayer;
@@ -118,6 +190,7 @@ function validLocation(place) {
     Math.abs(loc.lat) <= 90 && Math.abs(loc.lon) <= 180;
 }
 function useLocation(place) {
+  $("timeline-place").value = "";
   $("lat").value = place.location.lat.toFixed(5);
   $("lon").value = place.location.lon.toFixed(5);
   $("timeline").scrollIntoView({ behavior: "smooth" });
@@ -269,14 +342,21 @@ async function loadTimeline() {
   if (!form.reportValidity()) return;
   timelineController?.abort();
   const params = Object.fromEntries([...new FormData(form)].filter(([, value]) => value.trim() !== ""));
-  if (!params.lat && !params.lon) delete params.radius_km;
+  if (!params.lat && !params.lon && !params.place) delete params.radius_km;
   const controller = new AbortController();
   timelineController = controller;
+  $("timeline-resolved").textContent = "";
   status("timeline-status", "Loading daily counts…");
   try {
     const data = await request("/api/timeline", params, controller.signal);
     if (controller.signal.aborted) return;
     dailySeries = data.series;
+    const filters = data.filters;
+    const notes = [];
+    if (filters.text) notes.push("Text: " + filters.text);
+    if (filters.start_date || filters.end_date) notes.push("Dates: " + (filters.start_date || "Any") + " to " + (filters.end_date || "Any"));
+    if (filters.point) notes.push("Location: " + resolvedPoint(filters.point) + " · Radius: " + filters.radius_km + " km");
+    $("timeline-resolved").textContent = notes.join(" | ");
     $("timeline-total").textContent = format(data.total_documents);
     $("active-days").textContent = format(dailySeries.filter(day => day.count > 0).length);
     const peak = dailySeries.reduce((best, day) => !best || day.count > best.count ? day : best, null);
