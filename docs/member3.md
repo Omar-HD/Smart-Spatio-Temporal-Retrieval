@@ -22,7 +22,6 @@ Task 5b (ranked spatio-temporal retrieval) and the retrieval part of Task 6.
 
 ```bash
 docker compose up -d
-python src/create_index.py
 python src/indexer.py          # recreates the index -> always run embed.py after it
 python src/embed.py            # ~10 min the first time, seconds afterwards (cache)
 python src/retrieval.py A      # top-10 of Q1..Q5, BM25 only
@@ -49,7 +48,7 @@ empty, but not all three (422). `variant` is A, B, C or D.
   "query": {"text": "oil prices OPEC", "time": "last week of March 1987", "place": "Persian Gulf",
             "variant": "D", "size": 10,
             "time_range": {"gte": "1987-03-25", "lte": "1987-03-31"},
-            "point": {"lat": 36.32, "lon": 50.01}},
+            "point": {"lat": 26.0, "lon": 52.0}},
   "results": [{"id": "1234", "score": 31.2, "title": "...", "date": "1987-03-27T10:15:00",
                "dateline": "KUWAIT, March 27", "places": ["kuwait"],
                "geopoint": {"lat": 29.3, "lon": 47.9}, "geopoint_source": "dateline"}]
@@ -87,6 +86,9 @@ with relative dates resolved against 20 Oct 1987, the end of the collection.
 
 - The collection only has articles from 26 Feb, March, April, June
   (1, 2, 15, 16, 18, 19, 29) and 19–20 October 1987; the queries use these periods.
-- `geocode_cache.json` maps "Soviet Union" to Austria (lat 48.26, lon 14.50), so Q7 is
-  centred on the wrong place: a good error-analysis case, and worth fixing in Task 2.
+- The old `geocode_cache.json` mapped "Soviet Union" to Austria. The corrected
+  extractor maps it to Russia using `places_cache.json` (a modern-country
+  approximation, not an exact historical boundary). Persian Gulf now uses
+  the fixed representative point (26.0, 52.0). Recheck retrieval evaluation
+  against the corrected data and manually review newly pooled results.
 - On macOS the model runs on the CPU: the MPS (GPU) backend crashed on this machine.
