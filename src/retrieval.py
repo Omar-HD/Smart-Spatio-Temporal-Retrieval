@@ -165,6 +165,10 @@ def search(text="", time="", place="", variant="D", size=10):
         index=INDEX,
         query=query,
         size=size,
+        # Equal scores are ordered by article id, so ties come out the same on
+        # every machine and after every re-index (otherwise Lucene's internal
+        # doc order decides, and the evaluation pool is not reproducible).
+        sort=[{"_score": "desc"}, {"id": "asc"}],
         source=["title", "date", "dateline", "places", "geopoint", "geopoint_source"],
     )
     results = [
