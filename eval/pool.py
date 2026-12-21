@@ -19,7 +19,7 @@ Back up eval/judgments.csv first (outside the repository), then:
 import csv
 
 from common import (JUDGMENT_COLUMNS, JUDGMENTS_FILE, POOL_DEPTH, VARIANT_NAMES,
-                    load_queries)
+                    load_judgments, load_queries)
 
 
 def read_rows():
@@ -73,6 +73,7 @@ def retrieve_pool(queries):
 
 def main():
     queries = load_queries()
+    load_judgments()  # reject invalid or duplicate existing grades before writing
     old_rows = read_rows()
     old_grades = {(r["qid"], r["doc_id"]): r["grade"] for r in old_rows}
 

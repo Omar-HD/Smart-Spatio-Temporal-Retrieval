@@ -103,9 +103,20 @@ The index persists in its Docker volume; restart with `docker compose up -d`.
 `GET /api/search?text=&time=&place=&variant=D` ranks articles with BM25, semantic
 similarity, recency and localization; variants A–D switch signals on and off.
 See [docs/member3.md](docs/member3.md) for the ranking function, the API contract
-and the evaluation steps (`eval/pool.py`, `eval/tune.py`, `eval/evaluate.py`).
-After ranking or geocoding changes, back up the judgment file before regenerating
-the pool, review any new or changed judgments manually, and rerun the evaluation.
+and the evaluation steps. The integrated project uses fixed tuned weights; do not
+retune on the test queries. After ranking or geocoding changes, back up
+`eval/judgments.csv` before running:
+
+```powershell
+python eval/pool.py
+python eval/review_sheet.py
+# Manually grade the new rows in eval/judgments.csv (0, 1, or 2).
+python eval/coverage.py --repeat
+python eval/evaluate.py
+```
+
+Only use updated `eval/results.md` if coverage is complete and the grades were
+reviewed. Extraction results and limitations: [eval/extraction_results.md](eval/extraction_results.md).
 
 ## Notes
 

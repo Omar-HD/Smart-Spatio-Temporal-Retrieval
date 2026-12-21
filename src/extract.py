@@ -11,8 +11,10 @@ from geopy.geocoders import Nominatim
 
 try:
     from .parser import read_articles
+    from .fixed_regions import FIXED, fixed_name
 except ImportError:
     from parser import read_articles
+    from fixed_regions import FIXED, fixed_name
 
 LIMIT = None
 
@@ -43,15 +45,9 @@ ALIASES = {
     "east germany": "Germany",
     "uae": "United Arab Emirates",
     "holland": "Netherlands",
-    "gulf": "Persian Gulf",
-    "arabian gulf": "Persian Gulf",
     "l.a.": "Los Angeles",
     "la.": "Louisiana",
     "nz": "New Zealand",
-}
-FIXED = {
-    "Persian Gulf": {"lat": 26.0, "lon": 52.0, "country": None},
-    "Middle East": {"lat": 29.0, "lon": 41.0, "country": None},
 }
 ALLOWED = {"place", "boundary", "natural", "water", "waterway"}
 
@@ -67,6 +63,9 @@ def normalize(name):
     if name.endswith("'s"):
         name = name[:-2]
     name = name.strip(" ,-/")
+    region = fixed_name(name)
+    if region:
+        return region
     key = name.lower()
     name = ALIASES.get(key) or ALIASES.get(key.replace(".", "")) or name
     if name.isupper():
