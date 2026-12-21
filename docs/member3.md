@@ -12,10 +12,12 @@ Task 5b (ranked spatio-temporal retrieval) and the retrieval part of Task 6.
 | `src/search_api.py` | `GET /api/search`, included by `src/api.py` |
 | `eval/queries.json` | 15 test queries (Q1–Q15) + 3 training queries (T1–T3) |
 | `eval/metrics.py` | P@10, AP/MAP, nDCG@10 |
-| `eval/pool.py` | Top-20 of every variant → `eval/judgments.csv` for manual grading |
+| `eval/pool.py` | Top-20 of every variant → merged into `eval/judgments.csv`; never changes an existing grade |
+| `eval/review_sheet.py` | Full article text for every ungraded pair → `eval/review_sheet.md` (reading aid only) |
+| `eval/coverage.py` | Checks that every pooled pair has a grade (`--repeat`: reproducibility) |
 | `eval/tune.py` | Picks the weights on T1–T3 only |
-| `eval/evaluate.py` | Final tables → `eval/results.md` |
-| `tests/test_retrieval.py` | Unit tests (no Elasticsearch needed) |
+| `eval/evaluate.py` | Final tables → `eval/results.md`; refuses to run while pairs are unjudged |
+| `tests/test_retrieval.py`, `tests/test_eval.py` | Unit tests (no Elasticsearch needed) |
 | `tests/test_search_api.py` | API tests (need the populated index) |
 
 ## Run order
@@ -30,13 +32,21 @@ python -m uvicorn src.api:app --port 8001   # then /docs or /api/search?text=...
 python -m unittest tests.test_retrieval tests.test_search_api
 ```
 
-Evaluation:
+Evaluation (the order matters):
 
 ```bash
-python eval/pool.py            # -> eval/judgments.csv; the team fills "grade" (0/1/2)
-python eval/tune.py            # best weights on T1..T3 -> copy into WEIGHTS in src/retrieval.py
-python eval/evaluate.py        # -> eval/results.md (tables for the report)
+python eval/pool.py            # 1. pool with the default weights; the team grades (0/1/2)
+python eval/tune.py            # 2. best weights on T1..T3 -> copy into WEIGHTS in src/retrieval.py
+cp eval/judgments.csv ~/judgments_backup.csv
+python eval/pool.py            # 3. RE-POOL with the final weights: adds only the new pairs
+python eval/review_sheet.py    # 4. read the new articles, grade them by hand in judgments.csv
+python eval/coverage.py        # 5. must print "Evaluation coverage is complete."
+python eval/evaluate.py        # 6. -> eval/results.md (tables for the report)
 ```
+
+Step 3 is needed because changing the weights changes the top-20 of B, C and D:
+documents retrieved only with the final weights were never graded, and an ungraded
+document would silently count as not relevant.
 
 ## API contract (for the frontend)
 
@@ -81,6 +91,9 @@ with relative dates resolved against 20 Oct 1987, the end of the collection.
 - Grades: 0 = not relevant, 1 = partly, 2 = fully relevant to text, time and place.
 - P@10 and MAP count grade ≥ 1 as relevant; nDCG@10 uses the grades 0/1/2.
 - Weights are tuned on T1–T3 only and kept fixed for Q1–Q15.
+- After tuning, the pool is extended with the final weights' top-20, so every
+  document that the evaluated runs retrieve has a human grade (coverage = 100 %).
+- Ties in score are broken by article id, so the pool is the same on every machine.
 
 ## Notes
 

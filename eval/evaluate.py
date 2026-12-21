@@ -6,8 +6,12 @@ Writes eval/results.md (tables for the report) and prints them.
 
     python eval/evaluate.py
 """
-from common import EVAL_DIR, VARIANT_NAMES, load_judgments, load_queries, run_variant
+import sys
+
+from common import (EVAL_DIR, VARIANT_NAMES, load_judgments, load_queries,
+                    missing_judgments, run_variant)
 from metrics import evaluate_run
+import retrieval
 
 DESCRIPTIONS = {
     "A": "BM25 only",
@@ -20,17 +24,30 @@ DESCRIPTIONS = {
 def main():
     queries = load_queries("test")
     qrels, unjudged = load_judgments()
-    missing = [qid for qid in queries if qid not in qrels]
-    if unjudged or missing:
-        print(f"WARNING: {unjudged} pooled documents have no grade yet; "
-              f"queries without any judgment: {missing or 'none'}\n")
+    runs = {v: run_variant(queries, v) for v in VARIANT_NAMES}
+
+    # An ungraded document would silently count as "not relevant" and lower the
+    # scores, so refuse to report numbers until every retrieved pair is graded.
+    missing = missing_judgments(runs, qrels)
+    n_missing = sum(map(len, missing.values()))
+    if (n_missing or unjudged) and "--allow-incomplete" not in sys.argv:
+        print(f"Coverage incomplete: {n_missing} retrieved pairs without a grade, "
+              f"{unjudged} ungraded rows. Run pool.py, grade, then coverage.py.")
+        for qid, ids in missing.items():
+            print(f"  {qid}: {', '.join(ids)}")
+        raise SystemExit(1)
 
     per_variant, means = {}, {}
     for v in VARIANT_NAMES:
-        run = run_variant(queries, v)
-        per_variant[v], means[v] = evaluate_run(run, qrels)
+        per_variant[v], means[v] = evaluate_run(runs[v], qrels)
 
+    w = retrieval.WEIGHTS
+    judged = sum(len(qrels.get(q, {})) for q in queries)
     lines = ["## Retrieval quality (15 test queries)", "",
+             f"Weights (fixed, tuned on T1–T3 only): alpha={w['alpha']}, beta={w['beta']}, "
+             f"gamma={w['gamma']}, delta={w['delta']}; time scale {retrieval.TIME_SCALE}, "
+             f"geo scale {retrieval.GEO_SCALE}.",
+             f"Judged pairs for the test queries: {judged}; retrieved but unjudged: {n_missing}.", "",
              "| Variant | Signals | P@10 | MAP | nDCG@10 |", "|---|---|---|---|---|"]
     for v in VARIANT_NAMES:
         m = means[v]

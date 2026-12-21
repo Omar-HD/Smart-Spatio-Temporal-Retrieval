@@ -52,3 +52,19 @@ def run_variant(queries, variant, depth=POOL_DEPTH):
         out = search(q["text"], q["time"], q["place"], variant, size=depth)
         run[qid] = [r["id"] for r in out["results"]]
     return run
+
+
+def pool_runs(queries, depth=POOL_DEPTH):
+    """{variant: {qid: [doc ids]}} for all four variants with the current weights."""
+    return {v: run_variant(queries, v, depth) for v in VARIANT_NAMES}
+
+
+def missing_judgments(runs, qrels):
+    """{qid: sorted doc ids retrieved by any variant that have no grade}."""
+    missing = {}
+    for run in runs.values():
+        for qid, ids in run.items():
+            gaps = set(ids) - set(qrels.get(qid, {}))
+            if gaps:
+                missing.setdefault(qid, set()).update(gaps)
+    return {qid: sorted(ids, key=int) for qid, ids in missing.items()}
