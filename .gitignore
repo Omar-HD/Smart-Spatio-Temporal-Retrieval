@@ -8,3 +8,6 @@ data/
 cache/
 *.log
 *.zip
+
+# Generated reading material for manual relevance review
+eval/review_sheet.md

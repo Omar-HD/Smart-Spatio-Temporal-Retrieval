@@ -32,11 +32,18 @@ def load_queries(split=None):
 def load_judgments():
     """{qid: {doc_id: grade}} from judgments.csv; rows without a grade are skipped."""
     qrels, unjudged = {}, 0
+    seen = set()
     if not JUDGMENTS_FILE.exists():
         return qrels, unjudged
     with open(JUDGMENTS_FILE, newline="", encoding="utf-8") as f:
         for row in csv.DictReader(f):
             grade = row["grade"].strip()
+            pair = (row["qid"], row["doc_id"])
+            if pair in seen:
+                raise ValueError(f"Duplicate judgment: {pair}")
+            seen.add(pair)
+            if grade not in ("", "0", "1", "2"):
+                raise ValueError(f"Invalid grade {grade!r} for {pair}; expected 0, 1, 2 or blank")
             if grade == "":
                 unjudged += 1
                 continue

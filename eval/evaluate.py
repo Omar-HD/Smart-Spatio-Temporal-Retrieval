@@ -6,10 +6,8 @@ Writes eval/results.md (tables for the report) and prints them.
 
     python eval/evaluate.py
 """
-import sys
-
 from common import (EVAL_DIR, VARIANT_NAMES, load_judgments, load_queries,
-                    missing_judgments, run_variant)
+                    missing_judgments, pool_runs)
 from metrics import evaluate_run
 import retrieval
 
@@ -22,15 +20,18 @@ DESCRIPTIONS = {
 
 
 def main():
-    queries = load_queries("test")
+    # Verify the current pool for test AND training queries with the fixed weights.
+    all_queries = load_queries()
+    queries = {qid: q for qid, q in all_queries.items() if q["split"] == "test"}
     qrels, unjudged = load_judgments()
-    runs = {v: run_variant(queries, v) for v in VARIANT_NAMES}
+    all_runs = pool_runs(all_queries)
+    runs = {v: {qid: all_runs[v][qid] for qid in queries} for v in VARIANT_NAMES}
 
     # An ungraded document would silently count as "not relevant" and lower the
     # scores, so refuse to report numbers until every retrieved pair is graded.
-    missing = missing_judgments(runs, qrels)
+    missing = missing_judgments(all_runs, qrels)
     n_missing = sum(map(len, missing.values()))
-    if (n_missing or unjudged) and "--allow-incomplete" not in sys.argv:
+    if n_missing or unjudged:
         print(f"Coverage incomplete: {n_missing} retrieved pairs without a grade, "
               f"{unjudged} ungraded rows. Run pool.py, grade, then coverage.py.")
         for qid, ids in missing.items():
@@ -47,7 +48,9 @@ def main():
              f"Weights (fixed, tuned on T1–T3 only): alpha={w['alpha']}, beta={w['beta']}, "
              f"gamma={w['gamma']}, delta={w['delta']}; time scale {retrieval.TIME_SCALE}, "
              f"geo scale {retrieval.GEO_SCALE}.",
-             f"Judged pairs for the test queries: {judged}; retrieved but unjudged: {n_missing}.", "",
+             f"Judged pairs for the test queries: {judged}; retrieved but unjudged (test and training): {n_missing}.",
+             "MAP uses the top-20 retrieval depth and all available judged relevant documents per query. "
+             "P@10 and MAP treat grades 1–2 as relevant; nDCG@10 uses linear gains 0–2.", "",
              "| Variant | Signals | P@10 | MAP | nDCG@10 |", "|---|---|---|---|---|"]
     for v in VARIANT_NAMES:
         m = means[v]

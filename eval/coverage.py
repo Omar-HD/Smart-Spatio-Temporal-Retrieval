@@ -42,12 +42,15 @@ def main():
             which = [v for v in VARIANT_NAMES if set(runs[v][qid]) & set(missing[qid])]
             print(f"  {qid}: {', '.join(missing[qid])}   (retrieved by {''.join(which)})")
 
+    diffs = []
     if args.repeat:
         again = pool_runs(queries)
         diffs = [(v, q) for v in VARIANT_NAMES for q in queries if runs[v][q] != again[v][q]]
         print("\nRepeat run:", "identical rankings" if not diffs else
               f"{len(diffs)} rankings differ: {diffs}")
 
+    if diffs:
+        raise SystemExit("Evaluation ranking repeat check failed.")
     if n_missing or ungraded:
         raise SystemExit("Evaluation coverage is incomplete.")
     print("Evaluation coverage is complete.")
