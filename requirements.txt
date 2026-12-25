@@ -64,5 +64,5 @@ opentelemetry-api==1.46.2
 starlette==1.11.1
 uvicorn==0.58.0
 
-# Semantic search (Member 3): all-MiniLM-L6-v2 embeddings
+# Semantic search : all-MiniLM-L6-v2 embeddings
 sentence-transformers==6.3.0
