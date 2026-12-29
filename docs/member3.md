@@ -1,4 +1,3 @@
-# Member 3 — Ranked Retrieval & Semantic Search (Ghaith Fouqhaa)
 
 Task 5b (ranked spatio-temporal retrieval) and the retrieval part of Task 6.
 
